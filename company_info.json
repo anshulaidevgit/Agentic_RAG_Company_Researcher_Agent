@@ -1,0 +1,505 @@
+[
+  [
+    "Amazon_SDE_Hyderabad_demographic_gender_man_0_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "gender",
+      "category_value": "man",
+      "text": "Demographic ratings for Amazon - gender (man): Businessoutlookrating: 0.58. Careeropportunitiesrating: 3.6. Ceorating: 0.55. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.8. Overallrating: 3.5. Recommendtofriendrating: 0.61. Review count: 20391. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.58,
+        "careerOpportunitiesRating": 3.6,
+        "ceoRating": 0.55,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.61,
+        "reviewCount": 20391
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_gender_woman_0_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "gender",
+      "category_value": "woman",
+      "text": "Demographic ratings for Amazon - gender (woman): Businessoutlookrating: 0.54. Careeropportunitiesrating: 3.5. Ceorating: 0.51. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.1. Diversity and inclusionrating: 3.7. Overallrating: 3.4. Recommendtofriendrating: 0.56. Review count: 13055. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.54,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.51,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.1,
+        "diversityAndInclusionRating": 3.7,
+        "overallRating": 3.4,
+        "recommendToFriendRating": 0.56,
+        "reviewCount": 13055
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_gender_nonBinary_0_2",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "gender",
+      "category_value": "nonBinary",
+      "text": "Demographic ratings for Amazon - gender (nonBinary): Businessoutlookrating: 0.41. Careeropportunitiesrating: 3.1. Ceorating: 0.43. Compensation and benefitsrating: 3.4. Culture and valuesrating: 2.8. Diversity and inclusionrating: 3.2. Overallrating: 3.2. Recommendtofriendrating: 0.51. Review count: 664. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.41,
+        "careerOpportunitiesRating": 3.1,
+        "ceoRating": 0.43,
+        "compensationAndBenefitsRating": 3.4,
+        "cultureAndValuesRating": 2.8,
+        "diversityAndInclusionRating": 3.2,
+        "overallRating": 3.2,
+        "recommendToFriendRating": 0.51,
+        "reviewCount": 664
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_indigenousAmerican_1_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "indigenousAmerican",
+      "text": "Demographic ratings for Amazon - raceEthnicity (indigenousAmerican): Businessoutlookrating: 0.41. Careeropportunitiesrating: 3.4. Ceorating: 0.5. Compensation and benefitsrating: 3.6. Culture and valuesrating: 2.9. Diversity and inclusionrating: 3.6. Overallrating: 3.2. Recommendtofriendrating: 0.52. Review count: 751. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.41,
+        "careerOpportunitiesRating": 3.4,
+        "ceoRating": 0.5,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 2.9,
+        "diversityAndInclusionRating": 3.6,
+        "overallRating": 3.2,
+        "recommendToFriendRating": 0.52,
+        "reviewCount": 751
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_asian_1_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "asian",
+      "text": "Demographic ratings for Amazon - raceEthnicity (asian): Businessoutlookrating: 0.64. Careeropportunitiesrating: 3.8. Ceorating: 0.58. Compensation and benefitsrating: 3.8. Culture and valuesrating: 3.3. Diversity and inclusionrating: 3.8. Overallrating: 3.6. Recommendtofriendrating: 0.63. Review count: 7854. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.64,
+        "careerOpportunitiesRating": 3.8,
+        "ceoRating": 0.58,
+        "compensationAndBenefitsRating": 3.8,
+        "cultureAndValuesRating": 3.3,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.6,
+        "recommendToFriendRating": 0.63,
+        "reviewCount": 7854
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_nativeHawaiian_1_2",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "nativeHawaiian",
+      "text": "Demographic ratings for Amazon - raceEthnicity (nativeHawaiian): Businessoutlookrating: 0.43. Careeropportunitiesrating: 3.6. Ceorating: 0.57. Compensation and benefitsrating: 3.6. Culture and valuesrating: 3.3. Diversity and inclusionrating: 3.8. Overallrating: 3.5. Recommendtofriendrating: 0.67. Review count: 465. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.43,
+        "careerOpportunitiesRating": 3.6,
+        "ceoRating": 0.57,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 3.3,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.67,
+        "reviewCount": 465
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_middleEastern_1_3",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "middleEastern",
+      "text": "Demographic ratings for Amazon - raceEthnicity (middleEastern): Businessoutlookrating: 0.53. Careeropportunitiesrating: 3.6. Ceorating: 0.51. Compensation and benefitsrating: 3.8. Culture and valuesrating: 3.3. Diversity and inclusionrating: 3.7. Overallrating: 3.5. Recommendtofriendrating: 0.6. Review count: 598. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.53,
+        "careerOpportunitiesRating": 3.6,
+        "ceoRating": 0.51,
+        "compensationAndBenefitsRating": 3.8,
+        "cultureAndValuesRating": 3.3,
+        "diversityAndInclusionRating": 3.7,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.6,
+        "reviewCount": 598
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_blackOrAfricanAmerican_1_4",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "blackOrAfricanAmerican",
+      "text": "Demographic ratings for Amazon - raceEthnicity (blackOrAfricanAmerican): Businessoutlookrating: 0.54. Careeropportunitiesrating: 3.5. Ceorating: 0.55. Compensation and benefitsrating: 3.8. Culture and valuesrating: 3.1. Diversity and inclusionrating: 3.8. Overallrating: 3.4. Recommendtofriendrating: 0.59. Review count: 6490. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.54,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.55,
+        "compensationAndBenefitsRating": 3.8,
+        "cultureAndValuesRating": 3.1,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.4,
+        "recommendToFriendRating": 0.59,
+        "reviewCount": 6490
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_hispanicOrLatinx_1_5",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "hispanicOrLatinx",
+      "text": "Demographic ratings for Amazon - raceEthnicity (hispanicOrLatinx): Businessoutlookrating: 0.54. Careeropportunitiesrating: 3.5. Ceorating: 0.54. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.9. Overallrating: 3.5. Recommendtofriendrating: 0.62. Review count: 4784. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.54,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.54,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.9,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.62,
+        "reviewCount": 4784
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_raceEthnicity_white_1_6",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "raceEthnicity",
+      "category_value": "white",
+      "text": "Demographic ratings for Amazon - raceEthnicity (white): Businessoutlookrating: 0.54. Careeropportunitiesrating: 3.4. Ceorating: 0.47. Compensation and benefitsrating: 3.6. Culture and valuesrating: 3.0. Diversity and inclusionrating: 3.7. Overallrating: 3.3. Recommendtofriendrating: 0.53. Review count: 12049. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.54,
+        "careerOpportunitiesRating": 3.4,
+        "ceoRating": 0.47,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 3.0,
+        "diversityAndInclusionRating": 3.7,
+        "overallRating": 3.3,
+        "recommendToFriendRating": 0.53,
+        "reviewCount": 12049
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_sexualOrientation_yes_2_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "sexualOrientation",
+      "category_value": "yes",
+      "text": "Demographic ratings for Amazon - sexualOrientation (yes): Businessoutlookrating: 0.47. Careeropportunitiesrating: 3.3. Ceorating: 0.42. Compensation and benefitsrating: 3.6. Culture and valuesrating: 2.9. Diversity and inclusionrating: 3.6. Overallrating: 3.2. Recommendtofriendrating: 0.51. Review count: 3242. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.47,
+        "careerOpportunitiesRating": 3.3,
+        "ceoRating": 0.42,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 2.9,
+        "diversityAndInclusionRating": 3.6,
+        "overallRating": 3.2,
+        "recommendToFriendRating": 0.51,
+        "reviewCount": 3242
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_sexualOrientation_no_2_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "sexualOrientation",
+      "category_value": "no",
+      "text": "Demographic ratings for Amazon - sexualOrientation (no): Businessoutlookrating: 0.58. Careeropportunitiesrating: 3.5. Ceorating: 0.56. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.8. Overallrating: 3.5. Recommendtofriendrating: 0.6. Review count: 26820. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.58,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.56,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.6,
+        "reviewCount": 26820
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_disability_yes_3_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "disability",
+      "category_value": "yes",
+      "text": "Demographic ratings for Amazon - disability (yes): Businessoutlookrating: 0.44. Careeropportunitiesrating: 3.2. Ceorating: 0.35. Compensation and benefitsrating: 3.6. Culture and valuesrating: 2.7. Diversity and inclusionrating: 3.4. Overallrating: 3.0. Recommendtofriendrating: 0.43. Review count: 2470. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.44,
+        "careerOpportunitiesRating": 3.2,
+        "ceoRating": 0.35,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 2.7,
+        "diversityAndInclusionRating": 3.4,
+        "overallRating": 3.0,
+        "recommendToFriendRating": 0.43,
+        "reviewCount": 2470
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_disability_no_3_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "disability",
+      "category_value": "no",
+      "text": "Demographic ratings for Amazon - disability (no): Businessoutlookrating: 0.58. Careeropportunitiesrating: 3.6. Ceorating: 0.56. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.8. Overallrating: 3.5. Recommendtofriendrating: 0.6. Review count: 28547. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.58,
+        "careerOpportunitiesRating": 3.6,
+        "ceoRating": 0.56,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.6,
+        "reviewCount": 28547
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_parentOrCaregiver_parentOrGuardian_4_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "parentOrCaregiver",
+      "category_value": "parentOrGuardian",
+      "text": "Demographic ratings for Amazon - parentOrCaregiver (parentOrGuardian): Businessoutlookrating: 0.63. Careeropportunitiesrating: 3.5. Ceorating: 0.55. Compensation and benefitsrating: 3.8. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.8. Overallrating: 3.4. Recommendtofriendrating: 0.6. Review count: 7214. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.63,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.55,
+        "compensationAndBenefitsRating": 3.8,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.4,
+        "recommendToFriendRating": 0.6,
+        "reviewCount": 7214
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_parentOrCaregiver_caregiver_4_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "parentOrCaregiver",
+      "category_value": "caregiver",
+      "text": "Demographic ratings for Amazon - parentOrCaregiver (caregiver): Businessoutlookrating: 0.51. Careeropportunitiesrating: 3.2. Ceorating: 0.42. Compensation and benefitsrating: 3.6. Culture and valuesrating: 2.8. Diversity and inclusionrating: 3.4. Overallrating: 3.2. Recommendtofriendrating: 0.46. Review count: 862. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.51,
+        "careerOpportunitiesRating": 3.2,
+        "ceoRating": 0.42,
+        "compensationAndBenefitsRating": 3.6,
+        "cultureAndValuesRating": 2.8,
+        "diversityAndInclusionRating": 3.4,
+        "overallRating": 3.2,
+        "recommendToFriendRating": 0.46,
+        "reviewCount": 862
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_parentOrCaregiver_no_4_2",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "parentOrCaregiver",
+      "category_value": "no",
+      "text": "Demographic ratings for Amazon - parentOrCaregiver (no): Businessoutlookrating: 0.55. Careeropportunitiesrating: 3.5. Ceorating: 0.54. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.2. Diversity and inclusionrating: 3.8. Overallrating: 3.5. Recommendtofriendrating: 0.59. Review count: 22031. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.55,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.54,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.2,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.5,
+        "recommendToFriendRating": 0.59,
+        "reviewCount": 22031
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_veteranStatus_yes_5_0",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "veteranStatus",
+      "category_value": "yes",
+      "text": "Demographic ratings for Amazon - veteranStatus (yes): Businessoutlookrating: 0.58. Careeropportunitiesrating: 3.5. Ceorating: 0.54. Compensation and benefitsrating: 3.8. Culture and valuesrating: 2.9. Diversity and inclusionrating: 3.7. Overallrating: 3.3. Recommendtofriendrating: 0.53. Review count: 1880. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.58,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.54,
+        "compensationAndBenefitsRating": 3.8,
+        "cultureAndValuesRating": 2.9,
+        "diversityAndInclusionRating": 3.7,
+        "overallRating": 3.3,
+        "recommendToFriendRating": 0.53,
+        "reviewCount": 1880
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_demographic_veteranStatus_no_5_1",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "demographic_ratings",
+      "category": "veteranStatus",
+      "category_value": "no",
+      "text": "Demographic ratings for Amazon - veteranStatus (no): Businessoutlookrating: 0.55. Careeropportunitiesrating: 3.5. Ceorating: 0.52. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.1. Diversity and inclusionrating: 3.8. Overallrating: 3.4. Recommendtofriendrating: 0.57. Review count: 25606. ",
+      "raw_ratings_data": {
+        "businessOutlookRating": 0.55,
+        "careerOpportunitiesRating": 3.5,
+        "ceoRating": 0.52,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.1,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.4,
+        "recommendToFriendRating": 0.57,
+        "reviewCount": 25606
+      }
+    }
+  ],
+  [
+    "Amazon_SDE_Hyderabad_overall_employer_ratings",
+    [],
+    {
+      "company": "Amazon",
+      "role": "SDE",
+      "location": "Hyderabad",
+      "timestamp": "2025-12-17 11:48:26",
+      "chunk_type": "overall_employer_ratings",
+      "text": "Overall employer ratings for Amazon: Careeropportunitiesrating: 3.6. Ceorating: 0.55. Compensation and benefitsrating: 3.7. Culture and valuesrating: 3.3. Diversity and inclusionrating: 3.8. Overallrating: 3.6. Recommendtofriendrating: 0.62. Seniormanagementrating: 3.0. Worklifebalancerating: 3.1. ",
+      "raw_ratings_data": {
+        "careerOpportunitiesRating": 3.6,
+        "ceoRating": 0.55,
+        "compensationAndBenefitsRating": 3.7,
+        "cultureAndValuesRating": 3.3,
+        "diversityAndInclusionRating": 3.8,
+        "overallRating": 3.6,
+        "ratedCeo": {
+          "name": "Andrew Jassy ",
+          "photoUrl": "https://media.glassdoor.com/people/sql/6036/amazon-ceo1625468527461.png",
+          "title": "President and CEO"
+        },
+        "recommendToFriendRating": 0.62,
+        "seniorManagementRating": 3.0,
+        "workLifeBalanceRating": 3.1
+      }
+    }
+  ]
+]

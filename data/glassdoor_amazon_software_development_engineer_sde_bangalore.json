@@ -1,0 +1,45 @@
+{
+  "company": "Amazon",
+  "role": "Software Development Engineer (SDE)",
+  "location": "Bangalore",
+  "timestamp": "2025-12-17 11:47:56",
+  "company_research": {
+    "company_name": "Amazon",
+    "location_filter": "India",
+    "timestamp": "2025-12-17 11:47:16",
+    "raw_data": {},
+    "processed_data": {},
+    "summary": {},
+    "error": "No companies found for 'Amazon'"
+  },
+  "salary_data": {
+    "status": "OK",
+    "request_id": "60522104-61ad-4194-8a84-0ab28e078f8c",
+    "parameters": {
+      "job_title": "software development engineer (sde)",
+      "location": "bangalore",
+      "location_type": "ANY",
+      "domain": "www.glassdoor.com",
+      "years_of_experience": null
+    },
+    "data": {
+      "location": "Bangalore, India",
+      "job_title": "Software Development Engineer (SDE)",
+      "min_salary": 1085000,
+      "max_salary": 2242500,
+      "median_salary": 1670000,
+      "min_base_salary": 1000000,
+      "max_base_salary": 2000000,
+      "median_base_salary": 1500000,
+      "min_additional_pay": 85000,
+      "max_additional_pay": 242500,
+      "median_additional_pay": 170000,
+      "salary_period": "YEAR",
+      "salary_currency": "INR",
+      "salary_count": 8484,
+      "salaries_updated_at": "2025-08-06T23:26:17.000Z",
+      "link": "https://www.glassdoor.com/Salaries/company-salaries.htm?suggestCount=0&suggestChosen=false&sc.keyword=Software%20Development%20Engineer%20(SDE)&locT=C&locId=2940587",
+      "confidence": "VERY_HIGH"
+    }
+  }
+}

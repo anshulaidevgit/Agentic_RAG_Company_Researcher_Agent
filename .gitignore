@@ -1,0 +1,7 @@
+# Virtual environment
+venv/
+.env/
+
+# Environment variable files
+.env
+.env.*

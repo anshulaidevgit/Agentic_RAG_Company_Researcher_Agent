@@ -1,0 +1,4811 @@
+{
+  "company": "Flipkart",
+  "role": "Backend Engineer",
+  "location": "Bangalore",
+  "timestamp": "2025-12-17 11:48:53",
+  "company_research": {
+    "company_name": "Flipkart",
+    "location_filter": "India",
+    "timestamp": "2025-12-17 11:48:29",
+    "raw_data": {
+      "search": [
+        {
+          "id": 300494,
+          "logoURL": "https://media.glassdoor.com/sqlm/300494/flipkart-squareLogo-1739800482584.png",
+          "name": "Flipkart Group"
+        },
+        {
+          "id": 8567549,
+          "logoURL": null,
+          "name": "Flipkart Health Limited"
+        },
+        {
+          "id": 1886915,
+          "logoURL": "https://media.glassdoor.com/sqlm/1886915/flip-art-media-squareLogo-1687804554616.png",
+          "name": "Flip Art Media"
+        }
+      ],
+      "base_info": {
+        "bestProfile": {
+          "id": 53735
+        },
+        "coverPhoto": {
+          "hiResUrl": null
+        },
+        "id": 300494,
+        "links": {
+          "__typename": "EiEmployerLinks",
+          "benefitsUrl": "/Benefits/Flipkart-Benefits-E300494.htm",
+          "interviewUrl": "/Interview/Flipkart-Interview-Questions-E300494.htm",
+          "jobsUrl": "/Jobs/Flipkart-Jobs-E300494.htm",
+          "overviewUrl": "/Overview/Working-at-Flipkart-EI_IE300494.11,19.htm",
+          "reviewsUrl": "/Reviews/Flipkart-Reviews-E300494.htm",
+          "salariesUrl": "/Salary/Flipkart-Salaries-E300494.htm"
+        },
+        "name": "Flipkart Group",
+        "shortName": "Flipkart",
+        "squareLogoUrl": "https://media.glassdoor.com/sqls/300494/flipkart-squareLogo-1739800482486.png"
+      },
+      "reviews": {
+        "demographicRatingsRG": [
+          {
+            "category": "gender",
+            "categoryRatings": [
+              {
+                "categoryValue": "man",
+                "ratings": {
+                  "businessOutlookRating": 0.96,
+                  "careerOpportunitiesRating": 4.0,
+                  "ceoRating": 0.74,
+                  "compensationAndBenefitsRating": 3.7,
+                  "cultureAndValuesRating": 3.7,
+                  "diversityAndInclusionRating": 4.2,
+                  "overallRating": 3.9,
+                  "recommendToFriendRating": 0.97,
+                  "reviewCount": 56
+                }
+              },
+              {
+                "categoryValue": "woman",
+                "ratings": {
+                  "businessOutlookRating": 0.9,
+                  "careerOpportunitiesRating": 4.3,
+                  "ceoRating": 0.95,
+                  "compensationAndBenefitsRating": 3.9,
+                  "cultureAndValuesRating": 4.5,
+                  "diversityAndInclusionRating": 4.6,
+                  "overallRating": 4.3,
+                  "recommendToFriendRating": 0.95,
+                  "reviewCount": 31
+                }
+              },
+              {
+                "categoryValue": "nonBinary",
+                "ratings": null
+              }
+            ]
+          },
+          {
+            "category": "raceEthnicity",
+            "categoryRatings": [
+              {
+                "categoryValue": "indigenousAmerican",
+                "ratings": null
+              },
+              {
+                "categoryValue": "asian",
+                "ratings": {
+                  "businessOutlookRating": 0.89,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.77,
+                  "compensationAndBenefitsRating": 3.6,
+                  "cultureAndValuesRating": 4.0,
+                  "diversityAndInclusionRating": 4.4,
+                  "overallRating": 4.0,
+                  "recommendToFriendRating": 0.94,
+                  "reviewCount": 43
+                }
+              },
+              {
+                "categoryValue": "nativeHawaiian",
+                "ratings": null
+              },
+              {
+                "categoryValue": "middleEastern",
+                "ratings": null
+              },
+              {
+                "categoryValue": "blackOrAfricanAmerican",
+                "ratings": null
+              },
+              {
+                "categoryValue": "hispanicOrLatinx",
+                "ratings": null
+              },
+              {
+                "categoryValue": "white",
+                "ratings": null
+              }
+            ]
+          },
+          {
+            "category": "sexualOrientation",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 0.92,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.85,
+                  "compensationAndBenefitsRating": 3.8,
+                  "cultureAndValuesRating": 4.1,
+                  "diversityAndInclusionRating": 4.5,
+                  "overallRating": 4.1,
+                  "recommendToFriendRating": 0.96,
+                  "reviewCount": 60
+                }
+              }
+            ]
+          },
+          {
+            "category": "disability",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 0.92,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.85,
+                  "compensationAndBenefitsRating": 3.8,
+                  "cultureAndValuesRating": 4.3,
+                  "diversityAndInclusionRating": 4.5,
+                  "overallRating": 4.2,
+                  "recommendToFriendRating": 0.96,
+                  "reviewCount": 60
+                }
+              }
+            ]
+          },
+          {
+            "category": "parentOrCaregiver",
+            "categoryRatings": [
+              {
+                "categoryValue": "parentOrGuardian",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.5,
+                  "ceoRating": 1.0,
+                  "compensationAndBenefitsRating": 4.1,
+                  "cultureAndValuesRating": 4.8,
+                  "diversityAndInclusionRating": 4.6,
+                  "overallRating": 4.4,
+                  "recommendToFriendRating": 1.0,
+                  "reviewCount": 12
+                }
+              },
+              {
+                "categoryValue": "caregiver",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 0.9,
+                  "careerOpportunitiesRating": 4.0,
+                  "ceoRating": 0.82,
+                  "compensationAndBenefitsRating": 3.7,
+                  "cultureAndValuesRating": 4.2,
+                  "diversityAndInclusionRating": 4.6,
+                  "overallRating": 4.3,
+                  "recommendToFriendRating": 0.95,
+                  "reviewCount": 48
+                }
+              }
+            ]
+          },
+          {
+            "category": "veteranStatus",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 0.85,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.87,
+                  "compensationAndBenefitsRating": 3.6,
+                  "cultureAndValuesRating": 4.2,
+                  "diversityAndInclusionRating": 4.3,
+                  "overallRating": 4.3,
+                  "recommendToFriendRating": 0.93,
+                  "reviewCount": 28
+                }
+              }
+            ]
+          }
+        ],
+        "employer": {
+          "name": "Flipkart Group",
+          "shortName": "Flipkart"
+        },
+        "employerReviewsRG": {
+          "__typename": "EmployerReviewsRG",
+          "allReviewsCount": 7320,
+          "filteredReviewsCount": 6270,
+          "numberOfPages": 314,
+          "ratingCountDistribution": {
+            "overall": {
+              "fiveStars": 2258,
+              "fourStars": 2334,
+              "oneStar": 265,
+              "threeStars": 1105,
+              "twoStars": 308
+            }
+          },
+          "ratings": {
+            "careerOpportunitiesRating": 3.8,
+            "ceoRating": 0.77,
+            "compensationAndBenefitsRating": 3.5,
+            "cultureAndValuesRating": 3.6,
+            "diversityAndInclusionRating": 3.9,
+            "overallRating": 3.8,
+            "ratedCeo": {
+              "name": "Kalyan Krishnamurthy",
+              "photoUrl": null,
+              "title": "CEO"
+            },
+            "recommendToFriendRating": 0.72,
+            "seniorManagementRating": 3.3,
+            "workLifeBalanceRating": 3.4
+          },
+          "reviews": [
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "bosses aree the bosses of the bosses",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "CEO-Founder"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 1146562,
+                "name": "California City, CA",
+                "type": "CITY"
+              },
+              "pros": "e weather’s looking varied across the state. Southern California might still be feeling some lingering effects from rain earlier this week, though it’s likely clearing up by now. Meanwhile, up north, places like Nevada County could be seeing snow or mixed conditions, especially at higher elevations, given recent patterns of late-season precipitation.\n\nEvent-wise, it’s a lively day! The Coachella Valley Mu",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-04-05T02:46:33.260",
+              "reviewId": 96443632,
+              "summary": "southern caifornia teaxas"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "1. At times, work-life balance takes a major hit, commonly a few weeks before the sale events when there is deployment freeze and even the smallest of deployments have to go thorugh a large chain of approvals.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "1. The tech stack you get to work at Flipkart is probably one of the best in the country. \n2. You get to work on microservices while also staying close to the infra. \n3. The tech stack varies from team to team but in general, good tech is used in each org.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 4,
+              "ratingDiversityAndInclusion": 4,
+              "ratingOverall": 3,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2025-10-20T15:43:46.460",
+              "reviewId": 100767127,
+              "summary": "Good tech"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "was not enough pay and got boring",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Product Manager"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 1152268,
+                "name": "Indiana, PA",
+                "type": "CITY"
+              },
+              "pros": "i was good but was slow at times",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-09-27T18:28:27.563",
+              "reviewId": 100299658,
+              "summary": "jbuhi"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "No work-life balance due to high targets",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Business Development Manager"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 1146930,
+                "name": "Delhi, CA",
+                "type": "CITY"
+              },
+              "pros": "Ecommerce experience was great through this role",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 3,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-03-22T10:17:50.477",
+              "reviewId": 96059785,
+              "summary": "aa"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "i don't feel any cons to this company",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Company is good for technical improvement",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 5.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 5.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2025-02-21T20:39:47.903",
+              "reviewId": 95251347,
+              "summary": "Technical"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Less hike , not going ipo",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "UI Engineer II"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 5022492,
+                "name": "United States Coast Guard - Air Station Sacramento",
+                "type": "CITY"
+              },
+              "pros": "Good team , nice culture",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2024-10-19T12:44:44.933",
+              "reviewId": 92080743,
+              "summary": "Good team , nice culture"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Low salary as compared to market",
+              "countHelpful": 1,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Core tech in use so pretty good",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2024-03-19T01:41:26.897",
+              "reviewId": 85468722,
+              "summary": "Decent"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Growth is slow promotion takes time atleast 5 years",
+              "countHelpful": 1,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Hub In Charge"
+              },
+              "lengthOfEmployment": 4,
+              "location": {
+                "id": 3825821,
+                "name": "Lucknow, SC",
+                "type": "CITY"
+              },
+              "pros": "Work life balanced, opportunity to prove yourself",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 4,
+              "ratingDiversityAndInclusion": 3,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2024-02-22T21:48:34.910",
+              "reviewId": 84662060,
+              "summary": "Work culture"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Work gets extremely hectic at times with no work-life balance.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Area Manager"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Helpful environment, great intern program, good pay to start.",
+              "ratingBusinessOutlook": "NEUTRAL",
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": "NO_OPINION",
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 2,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2023-10-31T21:16:25.937",
+              "reviewId": 81437994,
+              "summary": "A good place to start!"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "Encourage managers at all levels to be more proactive in communication.",
+              "cons": "Organisational friction sometimes slows things down.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "VP Data Science"
+              },
+              "lengthOfEmployment": 4,
+              "location": {
+                "id": 1150505,
+                "name": "Seattle, WA",
+                "type": "CITY"
+              },
+              "pros": "Fast paced environment with genuinely nice and talented people.",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 4,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2023-10-09T09:48:15.013",
+              "reviewId": 80786898,
+              "summary": "Great place to work"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Some business units and teams will be very demanding.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Great product culture and learning curve.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2023-09-13T22:03:53.573",
+              "reviewId": 80050430,
+              "summary": "Good place to learn and move things fast"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "No",
+              "cons": "Worst at the same time",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Software Engineering Manager"
+              },
+              "lengthOfEmployment": 1,
+              "location": {
+                "id": 1152268,
+                "name": "Indiana, PA",
+                "type": "CITY"
+              },
+              "pros": "Best of the best if you word hard",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 2.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 4,
+              "ratingOverall": 2,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2023-08-26T11:27:32.847",
+              "reviewId": 79507992,
+              "summary": "Good"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Worklife balance can take a hit sometimes.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Senior Business Analyst"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Good and meaningful work. Flexibility to choose projects",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 3,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2023-06-06T10:33:37.313",
+              "reviewId": 77122961,
+              "summary": "Great company and benefits"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "ok to work for short duration",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "good team members and work",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 3,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2023-05-26T21:23:01.047",
+              "reviewId": 76828615,
+              "summary": "Good to work"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "If there is a shared focus on building an explar company, then chances of retaining goo talent are higher. The focus currently is only on revenue metrics which is slowly making the work culture regressive.",
+              "cons": "-  The aggressive and high-growth environment gives rise to very unhealthy competition where     \r\n    everyone appears to be fighting for credit \r\n- Managers often do not stand up for team members. You are on your own.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "- Get to work in a high-growth dynamnic environemnt and on interesting projects \r\n- Work and learn from some of the best in the industry \r\n- Work closely on the business side of things where you can learn more than in a process-oriented company. Can work on projects that make a real impact",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": "NO_OPINION",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 2,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2016-08-29T13:03:49.527",
+              "reviewId": 11725111,
+              "summary": "Senior Marketing Manager"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Bureaucracy had started creeping in. The previously existing flexibility in choosing projects had started fading away.",
+              "countHelpful": 1,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Senior Software Development Engineer"
+              },
+              "lengthOfEmployment": 2,
+              "location": null,
+              "pros": "I got to work with some of the smartest minds. There is a great work atmosphere with a good balance of work and fun. I had a brilliant learning curve as I got to work on multiple technologies within just two years. A lot of the work I did had a good amount visibility associated to it and so it was always felt like I was making a difference.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2017-01-25T21:14:33.957",
+              "reviewId": 13490678,
+              "summary": "Great experience overall"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "I see employees moving out sometimes because of unsatisfactory work. Please provide good work and maintain a good relationship with employees",
+              "cons": "1) Not all managers are good, choose your team carefully\r\n2) Travelling is a big hassle, plan your time accordingly",
+              "countHelpful": 1,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "1) Amazing set of people to work with\r\n2) Lot of new things to learn\r\n3) Fun environment to work in\r\n4) No rules and restrictions",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 5.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2016-04-07T12:02:03.613",
+              "reviewId": 10191370,
+              "summary": "Product Solution Engineer"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "There aren't \"cons\" as such. The place is growing rapidly and you might not be able to meet everyone. There are no technical cons.",
+              "countHelpful": 2,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "It is an extremely fun environment to work with! The perks are great, and the people are awesome and smart. It is a very inspiring place.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2015-02-25T12:18:54.637",
+              "reviewId": 5996056,
+              "summary": "UI Engineer"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "1. Work pressure\n2. No regular outings\nBut yeah, outings culture you can initiate yourself.\nOverall its a great learning and memorable experience in flipkart",
+              "countHelpful": 2,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "1. Work quality is great. Interesting problems.\n2. High impact due to smaller teams and growing company.\n3. Smart and helpful colleagues \n4. Inspiring place.\n5. Salary",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2015-06-05T11:06:29.137",
+              "reviewId": 6813335,
+              "summary": "Good for career start"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "its been more than 9 yrs. no more a startup, please streamline and put things and people in the right place, and bring some attention towards attrition.",
+              "cons": "chaos, no well defined processes, different culture in different teams",
+              "countHelpful": 1,
+              "employer": {
+                "id": 300494,
+                "shortName": "Flipkart",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": null,
+              "lengthOfEmployment": 1,
+              "location": {
+                "id": 3732038,
+                "name": "Main City, MO",
+                "type": "CITY"
+              },
+              "pros": "Young culture, non hierarchical , employee friendly flexible work environment",
+              "ratingBusinessOutlook": "NEGATIVE",
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 4,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 3,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2016-12-18T09:09:20.143",
+              "reviewId": 13038693,
+              "summary": "No more a startup ! Please change the mode"
+            }
+          ]
+        },
+        "reviewLocationsV2": {
+          "locations": [
+            {
+              "atlasType": "N",
+              "id": 192,
+              "name": "Pakistan"
+            },
+            {
+              "atlasType": "S",
+              "id": 6023,
+              "name": "Punjab"
+            },
+            {
+              "atlasType": "S",
+              "id": 6024,
+              "name": "Sind"
+            },
+            {
+              "atlasType": "M",
+              "id": 1122,
+              "name": "Karachi, Pakistan"
+            },
+            {
+              "atlasType": "C",
+              "id": 3212296,
+              "name": "Karāchi"
+            },
+            {
+              "atlasType": "N",
+              "id": 96,
+              "name": "Germany"
+            },
+            {
+              "atlasType": "S",
+              "id": 4680,
+              "name": "Bavaria"
+            },
+            {
+              "atlasType": "N",
+              "id": 1,
+              "name": "United States"
+            },
+            {
+              "atlasType": "S",
+              "id": 428,
+              "name": "New York State"
+            },
+            {
+              "atlasType": "M",
+              "id": 615,
+              "name": "New York City, NY"
+            },
+            {
+              "atlasType": "C",
+              "id": 1132348,
+              "name": "New York, NY"
+            },
+            {
+              "atlasType": "S",
+              "id": 386,
+              "name": "Missouri"
+            },
+            {
+              "atlasType": "S",
+              "id": 2124,
+              "name": "Indiana"
+            },
+            {
+              "atlasType": "S",
+              "id": 2280,
+              "name": "California"
+            },
+            {
+              "atlasType": "M",
+              "id": 508,
+              "name": "Los Angeles, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146821,
+              "name": "Los Angeles, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 727,
+              "name": "Riverside, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1147115,
+              "name": "Murrieta, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 553,
+              "name": "Merced, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146930,
+              "name": "Delhi, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 62,
+              "name": "Bakersfield, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146562,
+              "name": "California City, CA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3426,
+              "name": "Georgia"
+            },
+            {
+              "atlasType": "M",
+              "id": 52,
+              "name": "Atlanta, GA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1155583,
+              "name": "Atlanta, GA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3020,
+              "name": "Washington State"
+            },
+            {
+              "atlasType": "M",
+              "id": 781,
+              "name": "Seattle, WA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1150505,
+              "name": "Seattle, WA"
+            },
+            {
+              "atlasType": "S",
+              "id": 1141,
+              "name": "Kentucky"
+            },
+            {
+              "atlasType": "S",
+              "id": 1347,
+              "name": "Texas"
+            },
+            {
+              "atlasType": "M",
+              "id": 218,
+              "name": "Dallas-Fort Worth, TX"
+            },
+            {
+              "atlasType": "C",
+              "id": 1139977,
+              "name": "Dallas, TX"
+            },
+            {
+              "atlasType": "S",
+              "id": 3185,
+              "name": "Pennsylvania"
+            },
+            {
+              "atlasType": "M",
+              "id": 684,
+              "name": "Pittsburgh, PA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1152268,
+              "name": "Indiana, PA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3411,
+              "name": "South Carolina"
+            },
+            {
+              "atlasType": "N",
+              "id": 2,
+              "name": "United Kingdom"
+            },
+            {
+              "atlasType": "S",
+              "id": 7287,
+              "name": "England"
+            },
+            {
+              "atlasType": "M",
+              "id": 1035,
+              "name": "London, United Kingdom"
+            },
+            {
+              "atlasType": "C",
+              "id": 2671300,
+              "name": "London, England"
+            },
+            {
+              "atlasType": "M",
+              "id": 1044,
+              "name": "Manchester, United Kingdom"
+            },
+            {
+              "atlasType": "C",
+              "id": 3414961,
+              "name": "Hyde, England"
+            },
+            {
+              "atlasType": "N",
+              "id": 36,
+              "name": "Brazil"
+            },
+            {
+              "atlasType": "S",
+              "id": 3937,
+              "name": "São Paulo"
+            },
+            {
+              "atlasType": "S",
+              "id": 3926,
+              "name": "Minas Gerais"
+            },
+            {
+              "atlasType": "N",
+              "id": 6,
+              "name": "United Arab Emirates"
+            },
+            {
+              "atlasType": "S",
+              "id": 7282,
+              "name": "Dubai"
+            },
+            {
+              "atlasType": "M",
+              "id": 954,
+              "name": "Dubai, United Arab Emirates"
+            },
+            {
+              "atlasType": "C",
+              "id": 2204498,
+              "name": "Dubai"
+            },
+            {
+              "atlasType": "N",
+              "id": 203,
+              "name": "Romania"
+            },
+            {
+              "atlasType": "S",
+              "id": 6303,
+              "name": "Iasi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1636,
+              "name": "Iaşi, Romania"
+            },
+            {
+              "atlasType": "C",
+              "id": 3235082,
+              "name": "Iaşi"
+            },
+            {
+              "atlasType": "N",
+              "id": 237,
+              "name": "East Timor"
+            },
+            {
+              "atlasType": "N",
+              "id": 205,
+              "name": "Russia"
+            },
+            {
+              "atlasType": "S",
+              "id": 6368,
+              "name": "Moskva"
+            },
+            {
+              "atlasType": "M",
+              "id": 1159,
+              "name": "Moscow, Russia"
+            },
+            {
+              "atlasType": "C",
+              "id": 3348306,
+              "name": "Moscow, Moskva"
+            },
+            {
+              "atlasType": "N",
+              "id": 77,
+              "name": "Czech Republic"
+            },
+            {
+              "atlasType": "S",
+              "id": 4304,
+              "name": "Prague"
+            },
+            {
+              "atlasType": "M",
+              "id": 989,
+              "name": "Prague, Czech Republic"
+            },
+            {
+              "atlasType": "C",
+              "id": 2296178,
+              "name": "Prague"
+            },
+            {
+              "atlasType": "N",
+              "id": 16,
+              "name": "Australia"
+            },
+            {
+              "atlasType": "S",
+              "id": 3696,
+              "name": "Tasmania"
+            },
+            {
+              "atlasType": "N",
+              "id": 113,
+              "name": "Indonesia"
+            },
+            {
+              "atlasType": "S",
+              "id": 4973,
+              "name": "East Java"
+            },
+            {
+              "atlasType": "N",
+              "id": 211,
+              "name": "South Africa"
+            },
+            {
+              "atlasType": "S",
+              "id": 6781,
+              "name": "Gauteng"
+            },
+            {
+              "atlasType": "M",
+              "id": 1023,
+              "name": "Johannesburg, South Africa"
+            },
+            {
+              "atlasType": "C",
+              "id": 2638926,
+              "name": "Johannesburg"
+            },
+            {
+              "atlasType": "N",
+              "id": 115,
+              "name": "India"
+            },
+            {
+              "atlasType": "S",
+              "id": 4947,
+              "name": "Karnataka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471890,
+              "name": "Bellandur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2941717,
+              "name": "Whitefield"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470444,
+              "name": "RT Nagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2943066,
+              "name": "Mālūr, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469880,
+              "name": "Electronics City"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469514,
+              "name": "Marathahalli"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470143,
+              "name": "RajajiNagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830521,
+              "name": "Hosūr, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2946344,
+              "name": "Kolār, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944911,
+              "name": "Nelamangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938842,
+              "name": "Hoskote"
+            },
+            {
+              "atlasType": "C",
+              "id": 2936803,
+              "name": "Yelahanka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1094,
+              "name": "Gulbarga, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2945878,
+              "name": "Indi, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944251,
+              "name": "Gulbarga"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938696,
+              "name": "Bīdar"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470336,
+              "name": "Tūmkūr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4939,
+              "name": "Haryana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4953,
+              "name": "Tamil Nadu"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2837574,
+              "name": "Ambattūr"
+            },
+            {
+              "atlasType": "C",
+              "id": 2832925,
+              "name": "Gūduvāncheri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830501,
+              "name": "Arakkonam"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471719,
+              "name": "Madhavaram, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2864407,
+              "name": "Tirupati"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471890,
+              "name": "Bellandur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2941717,
+              "name": "Whitefield"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470444,
+              "name": "RT Nagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2943066,
+              "name": "Mālūr, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469880,
+              "name": "Electronics City"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469514,
+              "name": "Marathahalli"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470143,
+              "name": "RajajiNagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830521,
+              "name": "Hosūr, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2946344,
+              "name": "Kolār, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944911,
+              "name": "Nelamangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938842,
+              "name": "Hoskote"
+            },
+            {
+              "atlasType": "C",
+              "id": 2936803,
+              "name": "Yelahanka"
+            },
+            {
+              "atlasType": "S",
+              "id": 4944,
+              "name": "Maharashtra"
+            },
+            {
+              "atlasType": "M",
+              "id": 1070,
+              "name": "Mumbai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470376,
+              "name": "Andheri East"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851180,
+              "name": "Mumbai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2855926,
+              "name": "Sewri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2933225,
+              "name": "Thāne"
+            },
+            {
+              "atlasType": "C",
+              "id": 2930162,
+              "name": "Bhiwandi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2952413,
+              "name": "Ulhasnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2953778,
+              "name": "Vikhroli"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856019,
+              "name": "Vāshi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2859885,
+              "name": "Dighi, Maharashtra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2933388,
+              "name": "Vasai, Maharashtra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851994,
+              "name": "Kalyan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1072,
+              "name": "Pune, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856202,
+              "name": "Pune"
+            },
+            {
+              "atlasType": "C",
+              "id": 2952405,
+              "name": "Talegaon Dābhāde"
+            },
+            {
+              "atlasType": "S",
+              "id": 4962,
+              "name": "Madhya Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1079,
+              "name": "Indore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2876676,
+              "name": "Indore"
+            },
+            {
+              "atlasType": "S",
+              "id": 4937,
+              "name": "Delhi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4955,
+              "name": "West Bengal"
+            },
+            {
+              "atlasType": "M",
+              "id": 1086,
+              "name": "Calcutta, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901633,
+              "name": "Calcutta"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471421,
+              "name": "Dhulagari"
+            },
+            {
+              "atlasType": "C",
+              "id": 2904328,
+              "name": "Uluberiya"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901374,
+              "name": "Bardhaman"
+            },
+            {
+              "atlasType": "C",
+              "id": 2902288,
+              "name": "Haringhāta"
+            },
+            {
+              "atlasType": "C",
+              "id": 2903856,
+              "name": "Kalyani"
+            },
+            {
+              "atlasType": "C",
+              "id": 2904329,
+              "name": "Uttarpāra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2902444,
+              "name": "Durgapur, West Bengal"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901370,
+              "name": "Bāgnān"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901197,
+              "name": "Haldia, West Bengal"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901630,
+              "name": "Bhadreswar, West Bengal"
+            },
+            {
+              "atlasType": "S",
+              "id": 12207,
+              "name": "Telangana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            },
+            {
+              "atlasType": "C",
+              "id": 2882425,
+              "name": "Mahbubnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2885360,
+              "name": "Rāmāyampet"
+            },
+            {
+              "atlasType": "S",
+              "id": 4963,
+              "name": "Uttar Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "M",
+              "id": 1476,
+              "name": "Lucknow, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2873112,
+              "name": "Lucknow"
+            },
+            {
+              "atlasType": "C",
+              "id": 2873146,
+              "name": "Bahraich"
+            },
+            {
+              "atlasType": "C",
+              "id": 2867565,
+              "name": "Kānpur, Uttar Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4960,
+              "name": "Goa"
+            },
+            {
+              "atlasType": "S",
+              "id": 4938,
+              "name": "Gujarat"
+            },
+            {
+              "atlasType": "M",
+              "id": 1090,
+              "name": "Ahmadabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2935226,
+              "name": "Ahmedabad"
+            },
+            {
+              "atlasType": "S",
+              "id": 4952,
+              "name": "Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1093,
+              "name": "Jaipur, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2942216,
+              "name": "Jaipur, Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4949,
+              "name": "Orissa"
+            },
+            {
+              "atlasType": "S",
+              "id": 4933,
+              "name": "Andhra Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            },
+            {
+              "atlasType": "C",
+              "id": 2882425,
+              "name": "Mahbubnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2885360,
+              "name": "Rāmāyampet"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2837574,
+              "name": "Ambattūr"
+            },
+            {
+              "atlasType": "C",
+              "id": 2832925,
+              "name": "Gūduvāncheri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830501,
+              "name": "Arakkonam"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471719,
+              "name": "Madhavaram, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2864407,
+              "name": "Tirupati"
+            },
+            {
+              "atlasType": "S",
+              "id": 4961,
+              "name": "Bihar"
+            },
+            {
+              "atlasType": "M",
+              "id": 3079,
+              "name": "Patna, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2907004,
+              "name": "Patna, Bihar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2905233,
+              "name": "Gaya"
+            },
+            {
+              "atlasType": "C",
+              "id": 2905988,
+              "name": "Bihār Sharīf"
+            },
+            {
+              "atlasType": "S",
+              "id": 4950,
+              "name": "Pondicherry"
+            },
+            {
+              "atlasType": "S",
+              "id": 4951,
+              "name": "Punjab"
+            },
+            {
+              "atlasType": "S",
+              "id": 4964,
+              "name": "Chhattisgarh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4966,
+              "name": "Uttaranchal"
+            },
+            {
+              "atlasType": "S",
+              "id": 4942,
+              "name": "Kerala"
+            },
+            {
+              "atlasType": "M",
+              "id": 1082,
+              "name": "Cochin, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2868857,
+              "name": "Kottayam"
+            },
+            {
+              "atlasType": "C",
+              "id": 2867866,
+              "name": "Thrissur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887994,
+              "name": "Cochin"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887996,
+              "name": "Eranakulam"
+            },
+            {
+              "atlasType": "S",
+              "id": 4958,
+              "name": "Mizoram"
+            },
+            {
+              "atlasType": "S",
+              "id": 4965,
+              "name": "Jharkhand"
+            },
+            {
+              "atlasType": "S",
+              "id": 4934,
+              "name": "Assam"
+            },
+            {
+              "atlasType": "S",
+              "id": 4940,
+              "name": "Himachal Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4935,
+              "name": "Chandigarh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4957,
+              "name": "Arunachal Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4941,
+              "name": "Jammu and Kashmir"
+            },
+            {
+              "atlasType": "N",
+              "id": 54,
+              "name": "Colombia"
+            },
+            {
+              "atlasType": "S",
+              "id": 4208,
+              "name": "Casanare"
+            },
+            {
+              "atlasType": "N",
+              "id": 118,
+              "name": "Iran"
+            },
+            {
+              "atlasType": "S",
+              "id": 5028,
+              "name": "Khorāsān-e Raẕavī"
+            },
+            {
+              "atlasType": "N",
+              "id": 119,
+              "name": "Israel"
+            },
+            {
+              "atlasType": "S",
+              "id": 5078,
+              "name": "Tel Aviv"
+            },
+            {
+              "atlasType": "M",
+              "id": 1002,
+              "name": "Tel Aviv-Yafo, Israel"
+            },
+            {
+              "atlasType": "C",
+              "id": 2421096,
+              "name": "Tel Aviv-Yafo"
+            },
+            {
+              "atlasType": "N",
+              "id": 185,
+              "name": "Nicaragua"
+            },
+            {
+              "atlasType": "S",
+              "id": 5933,
+              "name": "Chinandega"
+            },
+            {
+              "atlasType": "M",
+              "id": 1602,
+              "name": "Managua, Nicaragua"
+            },
+            {
+              "atlasType": "C",
+              "id": 3011151,
+              "name": "Chinandega"
+            },
+            {
+              "atlasType": "N",
+              "id": 217,
+              "name": "Singapore"
+            }
+          ]
+        }
+      },
+      "interviews": {
+        "employerInterviews": {
+          "difficultySubmissionCount": 1111,
+          "difficultySum": 3528,
+          "employer": {
+            "name": "Flipkart Group",
+            "shortName": "Flipkart"
+          },
+          "filteredInterviewCount": 1111,
+          "interviewExperienceCounts": [
+            {
+              "count": 737,
+              "percentage": 67.0,
+              "type": "POSITIVE"
+            },
+            {
+              "count": 166,
+              "percentage": 15.090909,
+              "type": "NEGATIVE"
+            },
+            {
+              "count": 197,
+              "percentage": 17.90909,
+              "type": "NEUTRAL"
+            }
+          ],
+          "interviewObtainedChannelCounts": [
+            {
+              "count": 119,
+              "percentage": 13.773149,
+              "type": "RECRUITER"
+            },
+            {
+              "count": 38,
+              "percentage": 4.398148,
+              "type": "OTHER"
+            },
+            {
+              "count": 95,
+              "percentage": 10.99537,
+              "type": "EMPLOYEE_REFERRAL"
+            },
+            {
+              "count": 267,
+              "percentage": 30.902779,
+              "type": "COLLEGE"
+            },
+            {
+              "count": 36,
+              "percentage": 4.1666665,
+              "type": "IN_PERSON"
+            },
+            {
+              "count": 217,
+              "percentage": 25.11574,
+              "type": "APPLIED_ONLINE"
+            },
+            {
+              "count": 92,
+              "percentage": 10.648149,
+              "type": "STAFFING_AGENCY"
+            }
+          ],
+          "interviews": [
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101749346,
+              "jobTitle": {
+                "text": "Business Analyst"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Interview Process was very smooth , HR are very professional, I did mine back in 2023. I had 4 rounds - Pre screening, Guesstimates\n+ Puzzles, Case Studies, KPI Round , along with hands on SQL ",
+              "reviewDateTime": "2025-12-10T13:38:56.733",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "It had guesstimates, Puzzles, Case Studies and KPI idenitification Round."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101700308,
+              "jobTitle": {
+                "text": "Devops Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "2 rounds as a contract role, first techincal round, second semi technical with hypothetical questions about sre practices and on call incidents. interviewer were helping and did not mind if it took time to recall",
+              "reviewDateTime": "2025-12-08T08:53:19.113",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "terraform commands, scripting, gcp , gke"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101368708,
+              "jobTitle": {
+                "text": "Consultant"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "Easy process 3 round normal interview process no need to worry be prepared in way it can be handled it’s easy to clear all 3 rounds with normal preparation ……………       ",
+              "reviewDateTime": "2025-11-19T11:26:28.667",
+              "source": null,
+              "userQuestions": []
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101162870,
+              "jobTitle": {
+                "text": "SDE 1"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "started with self intro, then oops concepts and the projects i did. later,2 coding questions 1 array and 1 string solved array problem\nArray problem -return true if the array is strict mountain else false",
+              "reviewDateTime": "2025-11-09T09:17:19.803",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "OOPS  concepts, projects and problem solving\nArray problem -return true if the array is strict mountain else false"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 101036594,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "The client is facing an authorization issue where users performing the Sales Order creation process are receiving authorization errors in transaction VA01 and VA03. Business needs access to execute\nSales documents securely while ensuring compliance with SoD and internal controls. \nA background job that usually runs in 2 hours suddenly takes 8 hours. What's your troubleshooting process?",
+              "reviewDateTime": "2025-11-03T10:24:31.453",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "explain the overall work of yours ?"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 101497469,
+              "jobTitle": {
+                "text": "Data Scientist"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Interview starts with basic introduction of my project and my family, followed by interview question related to sql join two tables customer and order table was given and I have write a query for all the joins\n2) what is p-test and t-test?\n3) what is random forest and clustering based scenario question.",
+              "reviewDateTime": "2025-11-26T04:23:33.023",
+              "source": "STAFFING_AGENCY",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Interview starts with basic introduction of my project and my family, followed by interview question related to sql join two tables customer and order table was given and I have write a query for all the joins\n2) what is p-test and t-test?\n3) what is random forest and clustering based scenario question."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100863126,
+              "jobTitle": {
+                "text": "System Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "First the interviewer asked my intro and moved to my projects, next he asked me about ai applications and he ended up asking about my hobbies. Overall ithe interview experience was good",
+              "reviewDateTime": "2025-10-24T18:29:29.487",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Other than college activities what you do in your free time"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100724946,
+              "jobTitle": {
+                "text": "Manager"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "It will be of 3 round interview- 2 technical &amp; 1 HR round. smooth &amp; faster process. 1st round is of 30 Mins &amp; 2nd round is of 20 Mins. The questions related to previous experiences &amp; few problem solving scenarios in real life projects ",
+              "reviewDateTime": "2025-10-17T17:58:17.123",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 1,
+                  "question": "Factors considered while demand planning??"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEGATIVE",
+              "featured": false,
+              "id": 100590501,
+              "jobTitle": {
+                "text": "SDE-intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "On- campus, After getting selected for interview , they got short on panel and left without taking even first round interview of some students, worst ever internship drive experience, even shortlist was given based on alphabetical order",
+              "reviewDateTime": "2025-10-11T19:33:31.97",
+              "source": null,
+              "userQuestions": []
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100569138,
+              "jobTitle": {
+                "text": "SDE-intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "2 psds round striver sheet dsa and 1 hR types but kind of executive ones, not difficult i would rate, great experience, questions i didn't remember but yeah good one",
+              "reviewDateTime": "2025-10-10T13:03:09.37",
+              "source": null,
+              "userQuestions": []
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100471599,
+              "jobTitle": {
+                "text": "SDE 1"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "1. Registration of Interested Candidates\n2. Online Assessment ( 3 DSA Questions )\n3. Online Technical Interview 1 on Hirepro ( 1 DSA Question 30 mins )\n4. Online Managerial / Technical Interview 2 on Hirepro ( Projects &amp; DSA 1.5+ hours)\n5. Final Selection",
+              "reviewDateTime": "2025-10-06T17:16:40.447",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Data Structures &amp; Algorithms Question"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100428521,
+              "jobTitle": {
+                "text": "Learning Partner"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "5 rounds with general hr to final l&amp;d manager.. Average questions only.. No big L&amp;D related.. Shows that the interviewer is from non l&amp;d background. Could easily crack if you answer confidently",
+              "reviewDateTime": "2025-10-03T19:55:23.177",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Notice period to be minimized"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101765945,
+              "jobTitle": {
+                "text": "Associate Software Engineer Intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Got the interview opportunity through Flipkart GRID, which is a hackathon organised by flipkart and they offer interview opportunities to the top performers for internship as well as placements.\n\nI was asked 2 dsa questions:\n1. Merge sort on linked list\n2. BST to Greater tree\n\nBoth are medium level questions",
+              "reviewDateTime": "2025-12-11T11:11:47.29",
+              "source": "APPLIED_ONLINE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "1. Merge sort on linked list\n2. BST to Greater tree"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100620736,
+              "jobTitle": {
+                "text": "Software Development Engineer (SDE)"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "There are 2 rounds - one is coding round. Questions are of easy to medium level\n1)Find LCA in binary tree\n2)given an array of prime numbers and a positive integer k, consider a array of numbers whose prime factors consists of only primes given in the prime numbers list. Return the kth(1-based indexing) smallest element&nbsp;of&nbsp;the&nbsp;array\n\n",
+              "reviewDateTime": "2025-10-13T17:45:55.303",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Second round is for testing software knowledge\nThey asked me to design minimal version of twitter. Design schema and queries based on that schema."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100606612,
+              "jobTitle": {
+                "text": "Software Development Engineer (SDE)"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "First round 3 questions 1hr 30min time \nround 2 sort the stack without using extra space and next question is give the length of the last word in a string \nmany questions regarding my projects and simple dbms questions like what is meant by indexing",
+              "reviewDateTime": "2025-10-13T04:53:48.763",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "explain the logicfirst clearly and go to coding part next"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100118773,
+              "jobTitle": {
+                "text": "Manager"
+              },
+              "negotiationDescription": null,
+              "outcome": "DECLINE_OFFER",
+              "processDescription": "The entire process is extremely lengthy and can easily take up to two months or sometimes even more, which many people find very frustrating and exhausting. If you are someone who values quick responses and faster turnaround times, this may not be the right option for you because patience is absolutely necessary throughout. The waiting period itself can test your motivation, and the lack of timely updates adds to the difficulty. Therefore, it is strongly recommended that you only go ahead if you have sufficient time available and are mentally prepared to wait patiently for the response without rushing.",
+              "reviewDateTime": "2025-09-19T12:27:33.357",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "About my current role and work experience"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100085318,
+              "jobTitle": {
+                "text": "Summer Software Intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "there were 6 rounds in total first was resume shortlisting round. second was online assessment round. third was technical 4th was also technical 5th also technical. 6th was HR round. ",
+              "reviewDateTime": "2025-09-18T05:09:33.667",
+              "source": null,
+              "userQuestions": []
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100051562,
+              "jobTitle": {
+                "text": "Senior Frontend Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "DECLINE_OFFER",
+              "processDescription": "Medium Difficulty\n1. Machine Coding Round \n2. DS Algo Round - Leetcode Medium, Lenient\n3. JS Coding Round - Implement Custom Promise\n4. Product Design Round\n5. Hiring Manager Round",
+              "reviewDateTime": "2025-09-16T22:53:03.577",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Website performance tradeoffs and accessibility"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "NEGATIVE",
+              "featured": false,
+              "id": 99845806,
+              "jobTitle": {
+                "text": "SWE New Grad"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Inteview process was random. and random people got selected to the further rounds. The entire process should be more transparent and fair. Asked data structure algos and cs core subjects like oops, dbms etc",
+              "reviewDateTime": "2025-09-07T15:57:51.673",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Binary sorted matrix in dsa."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Flipkart Group",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/300494/flipkart-squareLogo-1739800482154.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99838499,
+              "jobTitle": {
+                "text": "Software Development Engineer (SDE)"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Online Assessment (OA) – 90 min, 2–3 DSA coding questions.\n\n\n2. Technical Rounds (1–2) – DSA, problem-solving, resume-based + ek machine coding round.\n\n\n3. (For senior roles) – System design round.\n\n\n4. Hiring Manager / HR – Behavioural + cultural fit.\n",
+              "reviewDateTime": "2025-09-06T22:55:56.107",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Tell me about yourself. And then ask asteroid collision"
+                }
+              ]
+            }
+          ],
+          "totalNumberOfPages": 56
+        },
+        "locations": {
+          "__typename": "ReviewLocationsV2",
+          "locations": [
+            {
+              "atlasType": "N",
+              "id": 192,
+              "name": "Pakistan"
+            },
+            {
+              "atlasType": "S",
+              "id": 6023,
+              "name": "Punjab"
+            },
+            {
+              "atlasType": "S",
+              "id": 6024,
+              "name": "Sind"
+            },
+            {
+              "atlasType": "M",
+              "id": 1122,
+              "name": "Karachi, Pakistan"
+            },
+            {
+              "atlasType": "C",
+              "id": 3212296,
+              "name": "Karāchi"
+            },
+            {
+              "atlasType": "N",
+              "id": 96,
+              "name": "Germany"
+            },
+            {
+              "atlasType": "S",
+              "id": 4680,
+              "name": "Bavaria"
+            },
+            {
+              "atlasType": "N",
+              "id": 1,
+              "name": "United States"
+            },
+            {
+              "atlasType": "S",
+              "id": 428,
+              "name": "New York State"
+            },
+            {
+              "atlasType": "M",
+              "id": 615,
+              "name": "New York City, NY"
+            },
+            {
+              "atlasType": "C",
+              "id": 1132348,
+              "name": "New York, NY"
+            },
+            {
+              "atlasType": "S",
+              "id": 386,
+              "name": "Missouri"
+            },
+            {
+              "atlasType": "S",
+              "id": 2124,
+              "name": "Indiana"
+            },
+            {
+              "atlasType": "S",
+              "id": 2280,
+              "name": "California"
+            },
+            {
+              "atlasType": "M",
+              "id": 508,
+              "name": "Los Angeles, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146821,
+              "name": "Los Angeles, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 727,
+              "name": "Riverside, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1147115,
+              "name": "Murrieta, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 553,
+              "name": "Merced, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146930,
+              "name": "Delhi, CA"
+            },
+            {
+              "atlasType": "M",
+              "id": 62,
+              "name": "Bakersfield, CA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1146562,
+              "name": "California City, CA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3426,
+              "name": "Georgia"
+            },
+            {
+              "atlasType": "M",
+              "id": 52,
+              "name": "Atlanta, GA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1155583,
+              "name": "Atlanta, GA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3020,
+              "name": "Washington State"
+            },
+            {
+              "atlasType": "M",
+              "id": 781,
+              "name": "Seattle, WA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1150505,
+              "name": "Seattle, WA"
+            },
+            {
+              "atlasType": "S",
+              "id": 1141,
+              "name": "Kentucky"
+            },
+            {
+              "atlasType": "S",
+              "id": 1347,
+              "name": "Texas"
+            },
+            {
+              "atlasType": "M",
+              "id": 218,
+              "name": "Dallas-Fort Worth, TX"
+            },
+            {
+              "atlasType": "C",
+              "id": 1139977,
+              "name": "Dallas, TX"
+            },
+            {
+              "atlasType": "S",
+              "id": 3185,
+              "name": "Pennsylvania"
+            },
+            {
+              "atlasType": "M",
+              "id": 684,
+              "name": "Pittsburgh, PA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1152268,
+              "name": "Indiana, PA"
+            },
+            {
+              "atlasType": "S",
+              "id": 3411,
+              "name": "South Carolina"
+            },
+            {
+              "atlasType": "N",
+              "id": 2,
+              "name": "United Kingdom"
+            },
+            {
+              "atlasType": "S",
+              "id": 7287,
+              "name": "England"
+            },
+            {
+              "atlasType": "M",
+              "id": 1035,
+              "name": "London, United Kingdom"
+            },
+            {
+              "atlasType": "C",
+              "id": 2671300,
+              "name": "London, England"
+            },
+            {
+              "atlasType": "M",
+              "id": 1044,
+              "name": "Manchester, United Kingdom"
+            },
+            {
+              "atlasType": "C",
+              "id": 3414961,
+              "name": "Hyde, England"
+            },
+            {
+              "atlasType": "N",
+              "id": 36,
+              "name": "Brazil"
+            },
+            {
+              "atlasType": "S",
+              "id": 3937,
+              "name": "São Paulo"
+            },
+            {
+              "atlasType": "S",
+              "id": 3926,
+              "name": "Minas Gerais"
+            },
+            {
+              "atlasType": "N",
+              "id": 6,
+              "name": "United Arab Emirates"
+            },
+            {
+              "atlasType": "S",
+              "id": 7282,
+              "name": "Dubai"
+            },
+            {
+              "atlasType": "M",
+              "id": 954,
+              "name": "Dubai, United Arab Emirates"
+            },
+            {
+              "atlasType": "C",
+              "id": 2204498,
+              "name": "Dubai"
+            },
+            {
+              "atlasType": "N",
+              "id": 203,
+              "name": "Romania"
+            },
+            {
+              "atlasType": "S",
+              "id": 6303,
+              "name": "Iasi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1636,
+              "name": "Iaşi, Romania"
+            },
+            {
+              "atlasType": "C",
+              "id": 3235082,
+              "name": "Iaşi"
+            },
+            {
+              "atlasType": "N",
+              "id": 237,
+              "name": "East Timor"
+            },
+            {
+              "atlasType": "N",
+              "id": 205,
+              "name": "Russia"
+            },
+            {
+              "atlasType": "S",
+              "id": 6368,
+              "name": "Moskva"
+            },
+            {
+              "atlasType": "M",
+              "id": 1159,
+              "name": "Moscow, Russia"
+            },
+            {
+              "atlasType": "C",
+              "id": 3348306,
+              "name": "Moscow, Moskva"
+            },
+            {
+              "atlasType": "N",
+              "id": 77,
+              "name": "Czech Republic"
+            },
+            {
+              "atlasType": "S",
+              "id": 4304,
+              "name": "Prague"
+            },
+            {
+              "atlasType": "M",
+              "id": 989,
+              "name": "Prague, Czech Republic"
+            },
+            {
+              "atlasType": "C",
+              "id": 2296178,
+              "name": "Prague"
+            },
+            {
+              "atlasType": "N",
+              "id": 16,
+              "name": "Australia"
+            },
+            {
+              "atlasType": "S",
+              "id": 3696,
+              "name": "Tasmania"
+            },
+            {
+              "atlasType": "N",
+              "id": 113,
+              "name": "Indonesia"
+            },
+            {
+              "atlasType": "S",
+              "id": 4973,
+              "name": "East Java"
+            },
+            {
+              "atlasType": "N",
+              "id": 211,
+              "name": "South Africa"
+            },
+            {
+              "atlasType": "S",
+              "id": 6781,
+              "name": "Gauteng"
+            },
+            {
+              "atlasType": "M",
+              "id": 1023,
+              "name": "Johannesburg, South Africa"
+            },
+            {
+              "atlasType": "C",
+              "id": 2638926,
+              "name": "Johannesburg"
+            },
+            {
+              "atlasType": "N",
+              "id": 115,
+              "name": "India"
+            },
+            {
+              "atlasType": "S",
+              "id": 4947,
+              "name": "Karnataka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471890,
+              "name": "Bellandur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2941717,
+              "name": "Whitefield"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470444,
+              "name": "RT Nagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2943066,
+              "name": "Mālūr, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469880,
+              "name": "Electronics City"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469514,
+              "name": "Marathahalli"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470143,
+              "name": "RajajiNagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830521,
+              "name": "Hosūr, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2946344,
+              "name": "Kolār, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944911,
+              "name": "Nelamangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938842,
+              "name": "Hoskote"
+            },
+            {
+              "atlasType": "C",
+              "id": 2936803,
+              "name": "Yelahanka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1094,
+              "name": "Gulbarga, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2945878,
+              "name": "Indi, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944251,
+              "name": "Gulbarga"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938696,
+              "name": "Bīdar"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470336,
+              "name": "Tūmkūr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4939,
+              "name": "Haryana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4953,
+              "name": "Tamil Nadu"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2837574,
+              "name": "Ambattūr"
+            },
+            {
+              "atlasType": "C",
+              "id": 2832925,
+              "name": "Gūduvāncheri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830501,
+              "name": "Arakkonam"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471719,
+              "name": "Madhavaram, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2864407,
+              "name": "Tirupati"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471890,
+              "name": "Bellandur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2941717,
+              "name": "Whitefield"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470444,
+              "name": "RT Nagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2943066,
+              "name": "Mālūr, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469880,
+              "name": "Electronics City"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469514,
+              "name": "Marathahalli"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470143,
+              "name": "RajajiNagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830521,
+              "name": "Hosūr, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2946344,
+              "name": "Kolār, Karnataka"
+            },
+            {
+              "atlasType": "C",
+              "id": 2944911,
+              "name": "Nelamangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 2938842,
+              "name": "Hoskote"
+            },
+            {
+              "atlasType": "C",
+              "id": 2936803,
+              "name": "Yelahanka"
+            },
+            {
+              "atlasType": "S",
+              "id": 4944,
+              "name": "Maharashtra"
+            },
+            {
+              "atlasType": "M",
+              "id": 1070,
+              "name": "Mumbai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470376,
+              "name": "Andheri East"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851180,
+              "name": "Mumbai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2855926,
+              "name": "Sewri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2933225,
+              "name": "Thāne"
+            },
+            {
+              "atlasType": "C",
+              "id": 2930162,
+              "name": "Bhiwandi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2952413,
+              "name": "Ulhasnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2953778,
+              "name": "Vikhroli"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856019,
+              "name": "Vāshi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2859885,
+              "name": "Dighi, Maharashtra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2933388,
+              "name": "Vasai, Maharashtra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851994,
+              "name": "Kalyan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1072,
+              "name": "Pune, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856202,
+              "name": "Pune"
+            },
+            {
+              "atlasType": "C",
+              "id": 2952405,
+              "name": "Talegaon Dābhāde"
+            },
+            {
+              "atlasType": "S",
+              "id": 4962,
+              "name": "Madhya Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1079,
+              "name": "Indore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2876676,
+              "name": "Indore"
+            },
+            {
+              "atlasType": "S",
+              "id": 4937,
+              "name": "Delhi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4955,
+              "name": "West Bengal"
+            },
+            {
+              "atlasType": "M",
+              "id": 1086,
+              "name": "Calcutta, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901633,
+              "name": "Calcutta"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471421,
+              "name": "Dhulagari"
+            },
+            {
+              "atlasType": "C",
+              "id": 2904328,
+              "name": "Uluberiya"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901374,
+              "name": "Bardhaman"
+            },
+            {
+              "atlasType": "C",
+              "id": 2902288,
+              "name": "Haringhāta"
+            },
+            {
+              "atlasType": "C",
+              "id": 2903856,
+              "name": "Kalyani"
+            },
+            {
+              "atlasType": "C",
+              "id": 2904329,
+              "name": "Uttarpāra"
+            },
+            {
+              "atlasType": "C",
+              "id": 2902444,
+              "name": "Durgapur, West Bengal"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901370,
+              "name": "Bāgnān"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901197,
+              "name": "Haldia, West Bengal"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901630,
+              "name": "Bhadreswar, West Bengal"
+            },
+            {
+              "atlasType": "S",
+              "id": 12207,
+              "name": "Telangana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            },
+            {
+              "atlasType": "C",
+              "id": 2882425,
+              "name": "Mahbubnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2885360,
+              "name": "Rāmāyampet"
+            },
+            {
+              "atlasType": "S",
+              "id": 4963,
+              "name": "Uttar Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "M",
+              "id": 1476,
+              "name": "Lucknow, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2873112,
+              "name": "Lucknow"
+            },
+            {
+              "atlasType": "C",
+              "id": 2873146,
+              "name": "Bahraich"
+            },
+            {
+              "atlasType": "C",
+              "id": 2867565,
+              "name": "Kānpur, Uttar Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4960,
+              "name": "Goa"
+            },
+            {
+              "atlasType": "S",
+              "id": 4938,
+              "name": "Gujarat"
+            },
+            {
+              "atlasType": "M",
+              "id": 1090,
+              "name": "Ahmadabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2935226,
+              "name": "Ahmedabad"
+            },
+            {
+              "atlasType": "S",
+              "id": 4952,
+              "name": "Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1093,
+              "name": "Jaipur, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2942216,
+              "name": "Jaipur, Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835065,
+              "name": "Ghaziabad"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918675,
+              "name": "Sonipat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921782,
+              "name": "Pānīpat"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920849,
+              "name": "Jhajjar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919457,
+              "name": "Farīdābād, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4470285,
+              "name": "Bhiwadi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4475367,
+              "name": "Greater Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921061,
+              "name": "Palwal, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4467677,
+              "name": "Civil Lines"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918470,
+              "name": "Rewāri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2919793,
+              "name": "Farrukhnagar, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2918483,
+              "name": "Tāoru"
+            },
+            {
+              "atlasType": "C",
+              "id": 2920231,
+              "name": "Ballabgarh, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469218,
+              "name": "Pitampura, Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 2835039,
+              "name": "Bulandshahr"
+            },
+            {
+              "atlasType": "S",
+              "id": 4949,
+              "name": "Orissa"
+            },
+            {
+              "atlasType": "S",
+              "id": 4933,
+              "name": "Andhra Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            },
+            {
+              "atlasType": "C",
+              "id": 2882425,
+              "name": "Mahbubnagar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2885360,
+              "name": "Rāmāyampet"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "C",
+              "id": 2837574,
+              "name": "Ambattūr"
+            },
+            {
+              "atlasType": "C",
+              "id": 2832925,
+              "name": "Gūduvāncheri"
+            },
+            {
+              "atlasType": "C",
+              "id": 2830501,
+              "name": "Arakkonam"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471719,
+              "name": "Madhavaram, Tamil Nadu"
+            },
+            {
+              "atlasType": "C",
+              "id": 2864407,
+              "name": "Tirupati"
+            },
+            {
+              "atlasType": "S",
+              "id": 4961,
+              "name": "Bihar"
+            },
+            {
+              "atlasType": "M",
+              "id": 3079,
+              "name": "Patna, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2907004,
+              "name": "Patna, Bihar"
+            },
+            {
+              "atlasType": "C",
+              "id": 2905233,
+              "name": "Gaya"
+            },
+            {
+              "atlasType": "C",
+              "id": 2905988,
+              "name": "Bihār Sharīf"
+            },
+            {
+              "atlasType": "S",
+              "id": 4950,
+              "name": "Pondicherry"
+            },
+            {
+              "atlasType": "S",
+              "id": 4951,
+              "name": "Punjab"
+            },
+            {
+              "atlasType": "S",
+              "id": 4964,
+              "name": "Chhattisgarh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4966,
+              "name": "Uttaranchal"
+            },
+            {
+              "atlasType": "S",
+              "id": 4942,
+              "name": "Kerala"
+            },
+            {
+              "atlasType": "M",
+              "id": 1082,
+              "name": "Cochin, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2868857,
+              "name": "Kottayam"
+            },
+            {
+              "atlasType": "C",
+              "id": 2867866,
+              "name": "Thrissur"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887994,
+              "name": "Cochin"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887996,
+              "name": "Eranakulam"
+            },
+            {
+              "atlasType": "S",
+              "id": 4958,
+              "name": "Mizoram"
+            },
+            {
+              "atlasType": "S",
+              "id": 4965,
+              "name": "Jharkhand"
+            },
+            {
+              "atlasType": "S",
+              "id": 4934,
+              "name": "Assam"
+            },
+            {
+              "atlasType": "S",
+              "id": 4940,
+              "name": "Himachal Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4935,
+              "name": "Chandigarh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4957,
+              "name": "Arunachal Pradesh"
+            },
+            {
+              "atlasType": "S",
+              "id": 4941,
+              "name": "Jammu and Kashmir"
+            },
+            {
+              "atlasType": "N",
+              "id": 54,
+              "name": "Colombia"
+            },
+            {
+              "atlasType": "S",
+              "id": 4208,
+              "name": "Casanare"
+            },
+            {
+              "atlasType": "N",
+              "id": 118,
+              "name": "Iran"
+            },
+            {
+              "atlasType": "S",
+              "id": 5028,
+              "name": "Khorāsān-e Raẕavī"
+            },
+            {
+              "atlasType": "N",
+              "id": 119,
+              "name": "Israel"
+            },
+            {
+              "atlasType": "S",
+              "id": 5078,
+              "name": "Tel Aviv"
+            },
+            {
+              "atlasType": "M",
+              "id": 1002,
+              "name": "Tel Aviv-Yafo, Israel"
+            },
+            {
+              "atlasType": "C",
+              "id": 2421096,
+              "name": "Tel Aviv-Yafo"
+            },
+            {
+              "atlasType": "N",
+              "id": 185,
+              "name": "Nicaragua"
+            },
+            {
+              "atlasType": "S",
+              "id": 5933,
+              "name": "Chinandega"
+            },
+            {
+              "atlasType": "M",
+              "id": 1602,
+              "name": "Managua, Nicaragua"
+            },
+            {
+              "atlasType": "C",
+              "id": 3011151,
+              "name": "Chinandega"
+            },
+            {
+              "atlasType": "N",
+              "id": 217,
+              "name": "Singapore"
+            }
+          ]
+        }
+      },
+      "locations": [
+        {
+          "addressLine1": "Svahgraha Construction and Holdings, Survey 6/2C, Vepampattu road, Koduvalli, Thiruvallur Taluk, Thiruvallur District, Chennai - 60055",
+          "cityName": "Chennai",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.5
+            }
+          },
+          "id": 475302,
+          "postalCode": "60055"
+        },
+        {
+          "addressLine1": "Survey No. 747,748,755, Village Induri, Taluka Maval, Pune, Maharashtra - 410507",
+          "cityName": "Pune",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 4.1
+            }
+          },
+          "id": 475300,
+          "postalCode": "410507"
+        },
+        {
+          "addressLine1": "SY NO 696, Gundlapochampally village , Medchal mandal , Ranga Reddy , Hyderabad - 501401 Telangana",
+          "cityName": "Hyderābād",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.9
+            }
+          },
+          "id": 475301,
+          "postalCode": "501401"
+        },
+        {
+          "addressLine1": "Khasra No.122,123 and 1132 Village Mati, Pargana Bijnaur, Tehsil & District-Lucknow Uttar Pradesh-226002",
+          "cityName": "Lucknow",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 4.3
+            }
+          },
+          "id": 475306,
+          "postalCode": "226002"
+        },
+        {
+          "addressLine1": "Bagnan ,NH-6, Kolkata West Bengal - 711303",
+          "cityName": "Calcutta",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.7
+            }
+          },
+          "id": 475303,
+          "postalCode": "711303"
+        },
+        {
+          "addressLine1": "WH 6 & 7 , Khasra No. 18,19,22,23, 20/1 (part) , 20/2 (Part), & 21 (Part) , Village Pathreri, Dist.Gurgaon, Haryana - 122413",
+          "cityName": "Gurgaon",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.9
+            }
+          },
+          "id": 475299,
+          "postalCode": "122413"
+        },
+        {
+          "addressLine1": "Land beariPlatina Logistic Park, Opposite Honest Restaurant, Ahmedabad – Rajkot National Highway 8, Bavla, Ahmedabad, Gujarat - 382 220",
+          "cityName": "Ahmedabad",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 4.4
+            }
+          },
+          "id": 475307,
+          "postalCode": "382220"
+        },
+        {
+          "addressLine1": "Nahar Industrial Enterprises , Focal Point, Plot No , B-3, B-8 & A-4, Ludhiana , Punjab - 141010",
+          "cityName": "Ludhiana",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.3
+            }
+          },
+          "id": 475305,
+          "postalCode": "141010"
+        },
+        {
+          "addressLine1": "Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bangalore, Karnataka, IN",
+          "cityName": "Bengaluru",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.8
+            }
+          },
+          "id": 467040,
+          "postalCode": "560103"
+        },
+        {
+          "addressLine1": "Plot No.DTA (Phase 2)-016,17 and 20 , 21 ,Mahindra World City Village - Newta, Tehshil-Sanganer,Off Jaipur Ajmer Road, NH-08,Jaipur, Rajasthan - 302027",
+          "cityName": "Jaipur",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.1
+            }
+          },
+          "id": 475304,
+          "postalCode": "302027"
+        }
+      ]
+    },
+    "processed_data": {
+      "company_info": {
+        "id": 300494,
+        "name": "Flipkart Group",
+        "short_name": "Flipkart",
+        "logo_url": "https://media.glassdoor.com/sqls/300494/flipkart-squareLogo-1739800482486.png",
+        "cover_photo": null,
+        "glassdoor_links": {
+          "__typename": "EiEmployerLinks",
+          "benefitsUrl": "/Benefits/Flipkart-Benefits-E300494.htm",
+          "interviewUrl": "/Interview/Flipkart-Interview-Questions-E300494.htm",
+          "jobsUrl": "/Jobs/Flipkart-Jobs-E300494.htm",
+          "overviewUrl": "/Overview/Working-at-Flipkart-EI_IE300494.11,19.htm",
+          "reviewsUrl": "/Reviews/Flipkart-Reviews-E300494.htm",
+          "salariesUrl": "/Salary/Flipkart-Salaries-E300494.htm"
+        }
+      },
+      "reviews_summary": {
+        "available": true,
+        "structure_type": "dict",
+        "keys": [
+          "demographicRatingsRG",
+          "employer",
+          "employerReviewsRG",
+          "reviewLocationsV2"
+        ]
+      },
+      "interview_summary": {
+        "available": true,
+        "structure_type": "dict",
+        "keys": [
+          "employerInterviews",
+          "locations"
+        ]
+      },
+      "salary_summary": {},
+      "locations_summary": {
+        "available": true,
+        "structure_type": "list",
+        "keys": []
+      }
+    },
+    "summary": {
+      "company_name": "Flipkart Group",
+      "location_filter": "India",
+      "company_id": 300494,
+      "official_name": "Flipkart Group",
+      "short_name": "Flipkart",
+      "logo_url": "https://media.glassdoor.com/sqls/300494/flipkart-squareLogo-1739800482486.png",
+      "cover_photo_url": null,
+      "glassdoor_available": true,
+      "data_availability": {
+        "base_info": true,
+        "reviews": true,
+        "interviews": true,
+        "locations": true
+      },
+      "glassdoor_links": {
+        "__typename": "EiEmployerLinks",
+        "benefitsUrl": "/Benefits/Flipkart-Benefits-E300494.htm",
+        "interviewUrl": "/Interview/Flipkart-Interview-Questions-E300494.htm",
+        "jobsUrl": "/Jobs/Flipkart-Jobs-E300494.htm",
+        "overviewUrl": "/Overview/Working-at-Flipkart-EI_IE300494.11,19.htm",
+        "reviewsUrl": "/Reviews/Flipkart-Reviews-E300494.htm",
+        "salariesUrl": "/Salary/Flipkart-Salaries-E300494.htm"
+      },
+      "recommendation": "Company verified on Glassdoor. Official name: Flipkart Group. Location data available for India region. Additional research data available through Glassdoor links."
+    }
+  },
+  "salary_data": {
+    "status": "OK",
+    "request_id": "39b218f8-b77d-42e2-889d-f28c1c608dcd",
+    "parameters": {
+      "job_title": "backend engineer",
+      "location": "bangalore",
+      "location_type": "ANY",
+      "domain": "www.glassdoor.com",
+      "years_of_experience": null
+    },
+    "data": {
+      "location": "Bangalore, India",
+      "job_title": "Backend Engineer",
+      "min_salary": 1075750,
+      "max_salary": 2566000,
+      "median_salary": 1645000,
+      "min_base_salary": 975750,
+      "max_base_salary": 2300000,
+      "median_base_salary": 1500000,
+      "min_additional_pay": 100000,
+      "max_additional_pay": 266000,
+      "median_additional_pay": 145000,
+      "salary_period": "YEAR",
+      "salary_currency": "INR",
+      "salary_count": 291,
+      "salaries_updated_at": "2024-04-20T03:58:30.000Z",
+      "link": "https://www.glassdoor.com/Salaries/company-salaries.htm?suggestCount=0&suggestChosen=false&sc.keyword=Backend%20Engineer&locT=C&locId=2940587",
+      "confidence": "VERY_HIGH"
+    }
+  }
+}

@@ -1,0 +1,2334 @@
+{
+  "company": "Razorpay",
+  "role": "Full Stack Engineer",
+  "location": "Bangalore",
+  "timestamp": "2025-12-17 11:49:15",
+  "company_research": {
+    "company_name": "Razorpay",
+    "location_filter": "India",
+    "timestamp": "2025-12-17 11:48:56",
+    "raw_data": {
+      "search": [
+        {
+          "id": 1146550,
+          "logoURL": "https://media.glassdoor.com/sqlm/1146550/razorpay-squarelogo-1513366840606.png",
+          "name": "Razorpay Software Private Limited"
+        }
+      ],
+      "base_info": {
+        "bestProfile": {
+          "id": 1279794
+        },
+        "coverPhoto": {
+          "hiResUrl": null
+        },
+        "id": 1146550,
+        "links": {
+          "__typename": "EiEmployerLinks",
+          "benefitsUrl": "/Benefits/Razorpay-Benefits-E1146550.htm",
+          "interviewUrl": "/Interview/Razorpay-Interview-Questions-E1146550.htm",
+          "jobsUrl": "/Jobs/Razorpay-Jobs-E1146550.htm",
+          "overviewUrl": "/Overview/Working-at-Razorpay-EI_IE1146550.11,19.htm",
+          "reviewsUrl": "/Reviews/Razorpay-Reviews-E1146550.htm",
+          "salariesUrl": "/Salary/Razorpay-Salaries-E1146550.htm"
+        },
+        "name": "Razorpay Software Private Limited",
+        "shortName": "Razorpay",
+        "squareLogoUrl": "https://media.glassdoor.com/sqls/1146550/razorpay-squarelogo-1513366840606.png"
+      },
+      "reviews": {
+        "demographicRatingsRG": [
+          {
+            "category": "gender",
+            "categoryRatings": [
+              {
+                "categoryValue": "man",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.72,
+                  "compensationAndBenefitsRating": 4.0,
+                  "cultureAndValuesRating": 3.7,
+                  "diversityAndInclusionRating": 3.6,
+                  "overallRating": 3.8,
+                  "recommendToFriendRating": 0.72,
+                  "reviewCount": 7
+                }
+              },
+              {
+                "categoryValue": "woman",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.5,
+                  "ceoRating": 1.0,
+                  "compensationAndBenefitsRating": 4.4,
+                  "cultureAndValuesRating": 4.9,
+                  "diversityAndInclusionRating": 4.9,
+                  "overallRating": 4.3,
+                  "recommendToFriendRating": 1.0,
+                  "reviewCount": 8
+                }
+              },
+              {
+                "categoryValue": "nonBinary",
+                "ratings": null
+              }
+            ]
+          },
+          {
+            "category": "raceEthnicity",
+            "categoryRatings": [
+              {
+                "categoryValue": "indigenousAmerican",
+                "ratings": null
+              },
+              {
+                "categoryValue": "asian",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.7,
+                  "ceoRating": 1.0,
+                  "compensationAndBenefitsRating": 4.4,
+                  "cultureAndValuesRating": 4.7,
+                  "diversityAndInclusionRating": 4.9,
+                  "overallRating": 4.8,
+                  "recommendToFriendRating": 1.0,
+                  "reviewCount": 8
+                }
+              },
+              {
+                "categoryValue": "nativeHawaiian",
+                "ratings": null
+              },
+              {
+                "categoryValue": "middleEastern",
+                "ratings": null
+              },
+              {
+                "categoryValue": "blackOrAfricanAmerican",
+                "ratings": null
+              },
+              {
+                "categoryValue": "hispanicOrLatinx",
+                "ratings": null
+              },
+              {
+                "categoryValue": "white",
+                "ratings": null
+              }
+            ]
+          },
+          {
+            "category": "sexualOrientation",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.2,
+                  "ceoRating": 0.78,
+                  "compensationAndBenefitsRating": 4.2,
+                  "cultureAndValuesRating": 4.0,
+                  "diversityAndInclusionRating": 4.0,
+                  "overallRating": 4.1,
+                  "recommendToFriendRating": 0.78,
+                  "reviewCount": 13
+                }
+              }
+            ]
+          },
+          {
+            "category": "disability",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.1,
+                  "ceoRating": 0.79,
+                  "compensationAndBenefitsRating": 4.0,
+                  "cultureAndValuesRating": 4.0,
+                  "diversityAndInclusionRating": 3.9,
+                  "overallRating": 4.1,
+                  "recommendToFriendRating": 0.8,
+                  "reviewCount": 13
+                }
+              }
+            ]
+          },
+          {
+            "category": "parentOrCaregiver",
+            "categoryRatings": [
+              {
+                "categoryValue": "parentOrGuardian",
+                "ratings": null
+              },
+              {
+                "categoryValue": "caregiver",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.7,
+                  "ceoRating": 1.0,
+                  "compensationAndBenefitsRating": 4.3,
+                  "cultureAndValuesRating": 4.7,
+                  "diversityAndInclusionRating": 4.9,
+                  "overallRating": 4.4,
+                  "recommendToFriendRating": 1.0,
+                  "reviewCount": 9
+                }
+              }
+            ]
+          },
+          {
+            "category": "veteranStatus",
+            "categoryRatings": [
+              {
+                "categoryValue": "yes",
+                "ratings": null
+              },
+              {
+                "categoryValue": "no",
+                "ratings": {
+                  "businessOutlookRating": 1.0,
+                  "careerOpportunitiesRating": 4.9,
+                  "ceoRating": 1.0,
+                  "compensationAndBenefitsRating": 4.5,
+                  "cultureAndValuesRating": 4.7,
+                  "diversityAndInclusionRating": 4.9,
+                  "overallRating": 4.9,
+                  "recommendToFriendRating": 1.0,
+                  "reviewCount": 7
+                }
+              }
+            ]
+          }
+        ],
+        "employer": {
+          "name": "Razorpay Software Private Limited",
+          "shortName": "Razorpay"
+        },
+        "employerReviewsRG": {
+          "__typename": "EmployerReviewsRG",
+          "allReviewsCount": 1305,
+          "filteredReviewsCount": 1180,
+          "numberOfPages": 59,
+          "ratingCountDistribution": {
+            "overall": {
+              "fiveStars": 365,
+              "fourStars": 423,
+              "oneStar": 93,
+              "threeStars": 219,
+              "twoStars": 76
+            }
+          },
+          "ratings": {
+            "careerOpportunitiesRating": 3.5,
+            "ceoRating": 0.82,
+            "compensationAndBenefitsRating": 3.2,
+            "cultureAndValuesRating": 3.4,
+            "diversityAndInclusionRating": 3.6,
+            "overallRating": 3.5,
+            "ratedCeo": {
+              "name": "Harshil Mathur",
+              "photoUrl": "https://media.glassdoor.com/people/sql/1146550/razorpay-ceo1464859975845.png",
+              "title": "Co-Founder"
+            },
+            "recommendToFriendRating": 0.64,
+            "seniorManagementRating": 2.8,
+            "workLifeBalanceRating": 3.2
+          },
+          "reviews": [
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "- Not much that can be mentioned here",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Product Analyst"
+              },
+              "lengthOfEmployment": 2,
+              "location": null,
+              "pros": "- Great work culture - Lot of ownership - Encouraging peers",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 5.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 5.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2023-01-19T14:38:01.657",
+              "reviewId": 72798541,
+              "summary": "Excellent company to work at"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "not a lot of technical challenges at this level",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Software Development Engineer"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Lots of ownership\nhelpful teammates",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-09-22T10:09:31.410",
+              "reviewId": 100171318,
+              "summary": "Perfect beginning opportunity to learn"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Average pay and slow growth",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Senior Consultant"
+              },
+              "lengthOfEmployment": 2,
+              "location": null,
+              "pros": "Good culture and stable company",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 4.0,
+              "reviewDateTime": "2025-02-12T19:34:21.620",
+              "reviewId": 94993105,
+              "summary": "Good stable company"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Work can be repeatative and long",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Accounatant"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 1132348,
+                "name": "New York, NY",
+                "type": "CITY"
+              },
+              "pros": "Potential for growth and apply your own thoughts",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2023-09-03T07:31:03.743",
+              "reviewId": 79725118,
+              "summary": "Good to work for"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "Keep working towards an IPO please :D",
+              "cons": "The startup now is too big and operates more like an established company.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Product Manager"
+              },
+              "lengthOfEmployment": 2,
+              "location": null,
+              "pros": "Was amazing to be a part of the team growing the startup together during the early days. \r\n\r\nFounders are really ambitious and have done right by the team and the mission!",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 5.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 4,
+              "ratingDiversityAndInclusion": 3,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 4.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2022-04-09T00:25:24.623",
+              "reviewId": 62521564,
+              "summary": "One of the most memorable experience"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "overworked \nunhelpful HR\nnot much else, everything else was good.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Good perks \ngrowing company \nsmart peers",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2022-01-10T01:12:05.750",
+              "reviewId": 57661640,
+              "summary": "Good company to work for"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "no comments no comments no comments",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Assistant Manager"
+              },
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "All is well , everything is good here",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 5.0,
+              "ratingWorkLifeBalance": 4.0,
+              "reviewDateTime": "2022-04-16T11:45:54.237",
+              "reviewId": 62862792,
+              "summary": "Nothing"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "great",
+              "cons": "very nice at work and life balance",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Associate"
+              },
+              "lengthOfEmployment": 2,
+              "location": null,
+              "pros": "good paying org with great scope",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 5.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 5.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 5,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 5.0,
+              "ratingWorkLifeBalance": 5.0,
+              "reviewDateTime": "2022-07-07T13:20:55.603",
+              "reviewId": 66425305,
+              "summary": "salary"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "1. The firm has had absolutely no success outside of their core payment gateway product. All their products and acquisitions have been duds. My read is this stems from having bad leaders who only care about their career growth, visibility and don't mange upwards. They do not have domain expertise or product intuition or vision and end up slowing down , demotivating and confusing their teams. They are mostly absent and only care about getting their work done i.e staff or group doc updates and provide absolutely no support.\n\n2. Abysmal pay - the pay is far below the market and they expect the world out of the PMs. They want PMs to build million dollar businesses, write comprehensive strategy docs and concept notes, lead delivery, drive GTM, manage 10s of different stakeholders, take responsibility and accountability for everything but pay at the level of average IC. Firms where PMs are just glorified project managers or scrum masters pay 20-30% more. \n\n3. No career growth - there is a very limited room for upward mobility on the payment gateway side because of mature product and growth already factored in. For the other business lines, i don't think they're ever going to meaningfully contribute to revenue or profits and carry an extremely high career risk. The reward is a joke, you're expected to put in founder level commitment and risk but get laughable fixed comp in return with no other growth incentives and if the bet tanks? Sorry ,you're on your own. This isn't like Microsoft or Amazon where you're getting cushy RSUs.\n\n4. Extremely low trust culture and hostile workplace - most people here are very hostile to collaboration, extremely guarded and territorial and generally not willing to help others. This is due to everyone especially PMs being overworked and under appreciated, so it's only natural that they're bitter and are not open to helping others. I guess this is the classic amazon model, where every PM, every POD is optimizing for their visibility and growth, that the firm doesn't end up growing because there's no alignment (either due to absence of good-will, mutual trust or missing leadership level alignment because the leaders are mostly absent and busy hiding from the mess). This hostility results in sales, PM, engg etc. constantly fighting with each other and blaming each other. This culture is encouraged as healthy friction but in most cases it's just people being petty, vindictive or defensive. There's no sense of togetherness or trust. You will most likely not enjoying working here due to this environment (even though the problem space is interesting and the autonomy is high)\n\n5. Non existent support leadership - leadership is very quick to point out  faults  in public forums but offers no help in 1-1 sessions. The attitude of leaders is demeaning and condescending during apollo and weekly reviews. I was a top performer(acc to my yearly review) and the only one driving most of the work in my pod, and my reward was questions and critique for other teams members slacking. The leaders are always cribbing and complaining about why projects were delayed and why blockers aren't being called out for help, but when they were called out they take no action to resolve it. This was ultimately the reason why I left. All the PMs in my group ended up clashing and fighting with each other due to misaligned priorities, increased our pressure and workload by dumping random leadership asks and this overall sabotaged the charter. It was unbelievable how clueless the CXO/ top leadership was about the whole situation, while the team could clearly see how some mid-level leaders were holding back progress. There was no way to give this feedback because all the HR surveys and 1-1 meetings are a joke, and there's absolutely no confidentiality.\n\nIf you're looking to stick around longer, this isn't the place.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Product Manager"
+              },
+              "lengthOfEmployment": 4,
+              "location": null,
+              "pros": "PMs get a lot of autonomy and ownership. The org is centred around PMs.\nThey're given almost limitless freedom to excute and even set the strategy and vision. \nThis is an actual PM job in every sense and sets a strong foundation. PMs are almost the PnL owners too, so it can't get real than this. A PM stint here is a massive learning opportunity.\n\nThis however has it's downsides as described below.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 1.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 1.0,
+              "ratingCultureAndValues": 1,
+              "ratingDiversityAndInclusion": 1,
+              "ratingOverall": 1,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 1.0,
+              "reviewDateTime": "2025-12-10T03:06:54.247",
+              "reviewId": 101747564,
+              "summary": "Great for learning but underpaid, overworked with bad culture"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "Promote Transparent Growth Opportunities\n\nEncourage managers to clearly communicate career paths and development criteria.\n\nThis helps ensure employees see equal opportunities for progression and reduces the perception of favoritism.\n\nImplement a Fair Talent Review Process\n\nIntroduce cross-functional or multi-leader performance evaluations so that growth discussions are not limited to a single manager’s view.\n\nThis helps recognize talent across teams and ensures merit-based advancement.\n\nStrengthen Leadership Training &amp; Accountability\n\nConduct leadership workshops focusing on inclusive management, coaching skills, and objective decision-making.\n\nAdd leadership KPIs around team engagement and retention of high performers.\n\nEncourage Mentorship Beyond Reporting Lines\n\nCreate mentorship or buddy programs where leaders can guide talent outside their direct teams.\n\nThis fosters cross-team learning and gives employees more visibility.\n\nRegular Employee Pulse Checks\n\nRun short, anonymous pulse surveys to identify areas where employees feel overlooked or disengaged.\n\nShare outcomes transparently and act on feedback to build trust.",
+              "cons": "“Leadership practices could be more inclusive. At times, it appears that growth opportunities are not evenly distributed, which may result in some talented individuals feeling overlooked.”",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Manager"
+              },
+              "lengthOfEmployment": 4,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "Food, Goodies, Ambience, Parties and colleagues",
+              "ratingBusinessOutlook": "NEGATIVE",
+              "ratingCareerOpportunities": 1.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 2,
+              "ratingDiversityAndInclusion": 1,
+              "ratingOverall": 2,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 4.0,
+              "reviewDateTime": "2025-11-04T01:36:44.370",
+              "reviewId": 101060219,
+              "summary": "Management needs some improvement"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "1. Give people a fair chance to defend PIP. Many managers seem to be putting folks on PiP as a purely top down decision.",
+              "cons": "1. Be vary of the Business Unit you're joining and speak to people before joining.\n2. A lot of cases where employees are put on PIP with no way to challenge the decision.\n3. Relative to the time before 2023. The politics has gone up a lot. It's difficult to grow up in your career unless you're gonna play politics and stick to your manager 24x7.\n4. Expectation from managers to work day and night and pretty much zero work life balance in many pods.\n5. Services and engineering is chaotic. too many incidents and people just try to play the blame game.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 4,
+              "location": null,
+              "pros": "1. the stock seems to be increasing considerably well with the founders being careful on when to go for an IPO.\n\n2. Free Lunch at Office.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 1.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 1.0,
+              "ratingCultureAndValues": 1,
+              "ratingDiversityAndInclusion": 1,
+              "ratingOverall": 1,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 1.0,
+              "reviewDateTime": "2025-11-20T04:21:30.180",
+              "reviewId": 101394482,
+              "summary": "Not worth Joining Anymore"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "More streamline of process is needed in POS Department",
+              "cons": "Sometimes too much work pressure if merchants related things go south.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Associate"
+              },
+              "lengthOfEmployment": 2,
+              "location": {
+                "id": 2921225,
+                "name": "Gurgaon, Haryana",
+                "type": "CITY"
+              },
+              "pros": "If you are in very crucial team, you’ll learn a lot.",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 5,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 5.0,
+              "ratingWorkLifeBalance": 4.0,
+              "reviewDateTime": "2025-12-13T05:09:28.263",
+              "reviewId": 101799731,
+              "summary": "Decent Work culture"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "Stop your  politics from bottom to top",
+              "cons": "Worst management and a lot of politics",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Customer Success Partner"
+              },
+              "lengthOfEmployment": 2,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "Goof in house facilities and lunch and snacks served",
+              "ratingBusinessOutlook": "NEGATIVE",
+              "ratingCareerOpportunities": 2.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 4.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 1,
+              "ratingOverall": 2,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2025-12-13T08:08:04.420",
+              "reviewId": 101801113,
+              "summary": "Bad experience"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Ezetap Mobile application is the offline payment gatesay solution i.e. POS which was acquired by razorpay. They've opened a branch in Mumbai. The Csuite come from sales culture, they've converted the whole company into a sales driven or sales oriented culture. The office environment has been created in a such a way where you feel like your responsible for the company not being profitable. There are no tools provided to the employees, everything is manually done on excel every conversation etc. Unrealistic expectations from all level of employees. No worklife balance at all. Work start a 9 30am and can go upto 9 30, 10 pm everyday, all 5 days working. No clear structure in the company. They hire you with on clear KRA, no matter what background you have, you'll be put jnto anyteam, every task is on priority. No team bonding, everyone is pitched against each other naturally because even in 3 months you can be fired, they play mind games to make you feel that you in the wrong all the time and you should be greatful that you've been hired and have something to do, if you're not greatful then you'll be slowly pushed out of the company, PIP is the solution for every mistake an employee ever makes. I can go on and on about the cons in the company. \nThe leaders have deliberately created a sad and depressing culture in office. Everyone is just sad all the time.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Solutions Consultant"
+              },
+              "lengthOfEmployment": 1,
+              "location": {
+                "id": 2851180,
+                "name": "Mumbai",
+                "type": "CITY"
+              },
+              "pros": "The location, the office space, the clients, the projects are good",
+              "ratingBusinessOutlook": "NEGATIVE",
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 1,
+              "ratingDiversityAndInclusion": 1,
+              "ratingOverall": 1,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 1.0,
+              "reviewDateTime": "2025-09-06T04:00:58.697",
+              "reviewId": 99831864,
+              "summary": "Ezetap Mobile application now Razorpay"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Employment is usually 3rd party",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": null,
+              "lengthOfEmployment": 0,
+              "location": null,
+              "pros": "Good vibes, very very good food and snacks with great pantry, very respectful of everyone, genuine people",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 4,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-12-09T21:35:20.183",
+              "reviewId": 101743605,
+              "summary": "Empathetic and understanding people"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "The company's culture and work life balance has degraded in the last few years.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Senrio Software Engineer"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "Good work, \nOwnership, \nLearning, \nCross team collaboration",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 0.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 0.0,
+              "ratingCultureAndValues": 0,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 3,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 0.0,
+              "ratingWorkLifeBalance": 0.0,
+              "reviewDateTime": "2025-12-08T05:33:40.327",
+              "reviewId": 101704258,
+              "summary": "work is good, culture not so much"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "Lot of office politics and favouritism to few old engg",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Senior Software Engineer"
+              },
+              "lengthOfEmployment": 4,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "Good Prod and Engg Work",
+              "ratingBusinessOutlook": "POSITIVE",
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": "APPROVE",
+              "ratingCompensationAndBenefits": 1.0,
+              "ratingCultureAndValues": 2,
+              "ratingDiversityAndInclusion": 2,
+              "ratingOverall": 2,
+              "ratingRecommendToFriend": "POSITIVE",
+              "ratingSeniorLeadership": 2.0,
+              "ratingWorkLifeBalance": 3.0,
+              "reviewDateTime": "2025-12-08T23:22:30.237",
+              "reviewId": 101721117,
+              "summary": "Good Product filled with office politics"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "No increment, Hiring freeze in most department, Cost cutting mode as they are preparing for IPO and want to show profits.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "lengthOfEmployment": 0,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "Joining perks, ESOPs, Free lunch and dinner",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 3.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 2.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 3,
+              "ratingOverall": 2,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2025-12-04T03:33:26.613",
+              "reviewId": 101640918,
+              "summary": "Would not recommend"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": null,
+              "cons": "1. Bad WLB\n2. Slow Growth",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": true,
+              "jobTitle": null,
+              "lengthOfEmployment": 2,
+              "location": {
+                "id": 2940587,
+                "name": "Bengaluru",
+                "type": "CITY"
+              },
+              "pros": "1. Good problems to solve",
+              "ratingBusinessOutlook": null,
+              "ratingCareerOpportunities": 4.0,
+              "ratingCeo": null,
+              "ratingCompensationAndBenefits": 3.0,
+              "ratingCultureAndValues": 3,
+              "ratingDiversityAndInclusion": 5,
+              "ratingOverall": 3,
+              "ratingRecommendToFriend": null,
+              "ratingSeniorLeadership": 3.0,
+              "ratingWorkLifeBalance": 2.0,
+              "reviewDateTime": "2025-12-08T03:07:19.023",
+              "reviewId": 101702105,
+              "summary": "Average WLB, Slow Growth"
+            },
+            {
+              "__typename": "EmployerReviewRG",
+              "advice": "Razorpay think twice before acquiring businesses.",
+              "cons": "Work ethics pathetic specially ezetap.  Employees were silently removed from the system which shows their zero employee empathy.. most disturbing fact is that why the hiring happens when in 6 months Employees are removed stating budget issues.",
+              "countHelpful": 0,
+              "employer": {
+                "id": 1146550,
+                "shortName": "Razorpay",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "featured": false,
+              "hasEmployerResponse": false,
+              "isCurrentJob": false,
+              "jobTitle": {
+                "text": "Regional Sales Manager"
+              },
+              "lengthOfEmployment": 1,
+              "location": null,
+              "pros": "None to be discussed here.",
+              "ratingBusinessOutlook": "NEGATIVE",
+              "ratingCareerOpportunities": 1.0,
+              "ratingCeo": "DISAPPROVE",
+              "ratingCompensationAndBenefits": 1.0,
+              "ratingCultureAndValues": 1,
+              "ratingDiversityAndInclusion": 0,
+              "ratingOverall": 1,
+              "ratingRecommendToFriend": "NEGATIVE",
+              "ratingSeniorLeadership": 1.0,
+              "ratingWorkLifeBalance": 1.0,
+              "reviewDateTime": "2025-12-05T22:25:08.500",
+              "reviewId": 101677810,
+              "summary": "Pathetic culture"
+            }
+          ]
+        },
+        "reviewLocationsV2": {
+          "locations": [
+            {
+              "atlasType": "N",
+              "id": 1,
+              "name": "United States"
+            },
+            {
+              "atlasType": "S",
+              "id": 428,
+              "name": "New York State"
+            },
+            {
+              "atlasType": "M",
+              "id": 615,
+              "name": "New York City, NY"
+            },
+            {
+              "atlasType": "C",
+              "id": 1132348,
+              "name": "New York, NY"
+            },
+            {
+              "atlasType": "S",
+              "id": 2733,
+              "name": "Iowa"
+            },
+            {
+              "atlasType": "M",
+              "id": 235,
+              "name": "Des Moines, IA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1149254,
+              "name": "Indianola, IA"
+            },
+            {
+              "atlasType": "N",
+              "id": 115,
+              "name": "India"
+            },
+            {
+              "atlasType": "S",
+              "id": 4947,
+              "name": "Karnataka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469747,
+              "name": "Adugodi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1094,
+              "name": "Gulbarga, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2945878,
+              "name": "Indi, Karnataka"
+            },
+            {
+              "atlasType": "S",
+              "id": 4939,
+              "name": "Haryana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4937,
+              "name": "Delhi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4953,
+              "name": "Tamil Nadu"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "S",
+              "id": 4938,
+              "name": "Gujarat"
+            },
+            {
+              "atlasType": "M",
+              "id": 1090,
+              "name": "Ahmadabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2935226,
+              "name": "Ahmedabad"
+            },
+            {
+              "atlasType": "S",
+              "id": 4952,
+              "name": "Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1093,
+              "name": "Jaipur, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2942216,
+              "name": "Jaipur, Rajasthan"
+            },
+            {
+              "atlasType": "S",
+              "id": 4944,
+              "name": "Maharashtra"
+            },
+            {
+              "atlasType": "M",
+              "id": 1070,
+              "name": "Mumbai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851180,
+              "name": "Mumbai"
+            },
+            {
+              "atlasType": "M",
+              "id": 1072,
+              "name": "Pune, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856202,
+              "name": "Pune"
+            },
+            {
+              "atlasType": "S",
+              "id": 4955,
+              "name": "West Bengal"
+            },
+            {
+              "atlasType": "M",
+              "id": 1086,
+              "name": "Calcutta, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901633,
+              "name": "Calcutta"
+            },
+            {
+              "atlasType": "S",
+              "id": 4963,
+              "name": "Uttar Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4942,
+              "name": "Kerala"
+            },
+            {
+              "atlasType": "M",
+              "id": 1082,
+              "name": "Cochin, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887994,
+              "name": "Cochin"
+            },
+            {
+              "atlasType": "S",
+              "id": 12207,
+              "name": "Telangana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            }
+          ]
+        }
+      },
+      "interviews": {
+        "employerInterviews": {
+          "difficultySubmissionCount": 417,
+          "difficultySum": 1279,
+          "employer": {
+            "name": "Razorpay Software Private Limited",
+            "shortName": "Razorpay"
+          },
+          "filteredInterviewCount": 417,
+          "interviewExperienceCounts": [
+            {
+              "count": 239,
+              "percentage": 57.314148,
+              "type": "POSITIVE"
+            },
+            {
+              "count": 119,
+              "percentage": 28.53717,
+              "type": "NEGATIVE"
+            },
+            {
+              "count": 59,
+              "percentage": 14.148681,
+              "type": "NEUTRAL"
+            }
+          ],
+          "interviewObtainedChannelCounts": [
+            {
+              "count": 54,
+              "percentage": 16.413374,
+              "type": "RECRUITER"
+            },
+            {
+              "count": 9,
+              "percentage": 2.7355623,
+              "type": "OTHER"
+            },
+            {
+              "count": 47,
+              "percentage": 14.285714,
+              "type": "EMPLOYEE_REFERRAL"
+            },
+            {
+              "count": 72,
+              "percentage": 21.884499,
+              "type": "COLLEGE"
+            },
+            {
+              "count": 10,
+              "percentage": 3.0395136,
+              "type": "IN_PERSON"
+            },
+            {
+              "count": 129,
+              "percentage": 39.20973,
+              "type": "APPLIED_ONLINE"
+            },
+            {
+              "count": 8,
+              "percentage": 2.431611,
+              "type": "STAFFING_AGENCY"
+            }
+          ],
+          "interviews": [
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101549709,
+              "jobTitle": {
+                "text": "Senior Associate"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "3 rounds of interview, mosthly about the background, how you manage the merchants, how you're clam in a difficult matter, if join razorpay what value you'll bring. how you connect to CFO and CEO's.",
+              "reviewDateTime": "2025-11-29T06:39:45.89",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Last experine and product knowledge "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101306724,
+              "jobTitle": {
+                "text": "SDE-2 Frontend Developer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Process Overview\n\nApplied via careers portal. HR screening covered experience, tech stack (React, JS/TS), and compensation expectations.\n\nRound 1: Online Assessment\n\nTwo medium-level coding questions focused on arrays and async programming patterns in JavaScript.\n\nRound 2: Frontend Technical\n\nLive coding + React questions. Built a small component with pagination and API search. Discussed performance, state management, and code structure.\n\nRound 3: Frontend System Design\n\nDesigned a dashboard analytics page with filters, caching, rate-limited API calls, and virtualized lists. Interviewer evaluated clarity, trade-offs, and scalability.\n\nRound 4: Hiring Manager\n\nProject deep dive, ownership, handling production issues, and collaboration. Very conversational.",
+              "reviewDateTime": "2025-11-16T12:21:03.017",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "They asked me to explain how I would optimize a React application that’s suffering from frequent re-renders and slow UI updates. They wanted a step-by-step approach, not just tools."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 2,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100824332,
+              "jobTitle": {
+                "text": "Senior DevOps Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "4 rounds of interview\nall were coding and technical mix\nit was very difficult\nadvanced networking questions will be asked\nk8s, linux, docker, aws questions\ncoding will be easy level questions\n",
+              "reviewDateTime": "2025-10-23T05:50:03.56",
+              "source": "RECRUITER",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "AWS VPC questions. Terraform related questions."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100647087,
+              "jobTitle": {
+                "text": "SDE-intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "There. Was 1 oa and 1 technical and 1 tecnolmagerial round focused on dsa and projects mostly dsa question are medium striver sheet I would say ,need grasp over ur projects and functionalities",
+              "reviewDateTime": "2025-10-14T17:28:00.54",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "How would u apporach a problem u don't know about and ur peers are not helping enough in razorpay "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100615823,
+              "jobTitle": {
+                "text": "Senior Product Designer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Interview process was pretty straighforward-  \nRound 1- Portfolio\nRound 2- Whiteboarding\nMy portfolio round went well where they asked questions around process followed etc. but second round which was whiteboarding had high expectations.",
+              "reviewDateTime": "2025-10-13T14:28:58.283",
+              "source": "RECRUITER",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Whats your usual design process like?"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101307425,
+              "jobTitle": {
+                "text": "Senior Engineering Manager"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Two rounds, one of HLD and other LLD. In depth discussion, was asked to write code. Questions were of medium difficulty. Overall good experience, panel were nice, helpful and clear with requirements.",
+              "reviewDateTime": "2025-11-16T13:45:24.15",
+              "source": "APPLIED_ONLINE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "What are the failure points in the HLD."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101142552,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Was easy to medium , but unfortunately I was not selected for that opportunity. I was asked to give my introduction followed by there was one LC medium dsa problem was given to solve.",
+              "reviewDateTime": "2025-11-07T18:07:28.61",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "First they said me to introduce myself."
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 101721776,
+              "jobTitle": {
+                "text": "Backend Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Razorpay recently visited our campus for the Backend Engineer Intern role, and I was fortunate to be part of the interview process. It was a challenging yet very insightful experience.\n\nThe process began with an Online Assessment (OA) consisting of 3 DSA problems to be solved in 1.5 hours, which tested both problem-solving ability and time management.\n\nI then advanced to the DSA interview round, where I was asked two problems:\n\nLeetCode 665 – Non-decreasing Array\n\nLargest Rectangle in Histogram\n\nI was able to solve both problems and explain my approach, edge cases, and optimizations clearly. The interviewer was extremely approachable and encouraged discussion, making it a great learning experience.\n\nFollowing this, I was shortlisted for the Hiring Manager round, which focused on:\n\nMy projects and hands-on experience\n\nCS fundamentals like Operating Systems and Computer Networks\n\nMy overall BTech journey and learning curve\n\nThe discussion went really well and was more conversational, focusing on depth of understanding and real-world applications.",
+              "reviewDateTime": "2025-12-09T08:13:12.653",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "In first interview i got Leetcode 665, and leetcode 84"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100269108,
+              "jobTitle": {
+                "text": "Analyst"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "3 round + test.\nInterview is based on tech stack and guesstimate and case study like if a particular metric is down then do RCA.\nOverall it was moderate level difficulty.",
+              "reviewDateTime": "2025-09-26T08:13:14.757",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "SQL, excel, python, tableau questions, "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100242793,
+              "jobTitle": {
+                "text": "Inside Sales Representative"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Application once done will receive a call from HR and HR will schedule interview after 2 weeks, interview can be rescheduled later and a person from management role will take an interview and directly on the face they reject ",
+              "reviewDateTime": "2025-09-25T08:33:12.903",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Do yopu have work experience in FINTECH "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "NEGATIVE",
+              "featured": false,
+              "id": 100114033,
+              "jobTitle": {
+                "text": "Associate Business Analyst"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "We had 2 rounds. The 1st round was quite strange, as the interviewer did not seem interested from the beginning but I got shortlisted to the final round .the final interview went really well .the interviewer was who I was supposed to work with and I certainly got the job from her end.\nBut then the hr ghosted me and then few days later I get an auto generated email that I did not get the job ",
+              "reviewDateTime": "2025-09-19T07:18:48.023",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Explain difference between rank , dense rank and row number"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 100713251,
+              "jobTitle": {
+                "text": "Software Developer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Interview was challenging, No need to panic, that was the only reason I didn't get selected, even if you don't know the answer, be humble and let them know you'll learn about it, though there is a human factor, so the behavior might differ from interviewer to interviewer.",
+              "reviewDateTime": "2025-10-17T06:15:47.773",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "OA related questions that we had in college"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100695820,
+              "jobTitle": {
+                "text": "Principal Software Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "The interview process was very well-organized with all interviews starting on time. The discussions were deeply technical and insightful and I found the detailed feedback on my strengths and areas for improvement to be very valuable.",
+              "reviewDateTime": "2025-10-16T14:13:31.68",
+              "source": "RECRUITER",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Asked me to explain about the challenging project that I have worked on. "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99426926,
+              "jobTitle": {
+                "text": "Software Development Engineer (SDE) Intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "1st round online test 2nd round 2 dsa questions (next palindrome number and coin change ) 3rd round core concepts and projects in depth were asked. Interview was smooth and easy",
+              "reviewDateTime": "2025-08-18T13:23:17.357",
+              "source": "COLLEGE",
+              "userQuestions": []
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "DIFFICULT",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99384238,
+              "jobTitle": {
+                "text": "Software Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "DECLINE_OFFER",
+              "processDescription": "4 technical interviews. All virtual. I was selected for SDE 2 role but they were not able to match my current comp and they did not budge to offer me Sr. SDE role. So I declined the offer.",
+              "reviewDateTime": "2025-08-15T13:31:41.15",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Machine coding - Design in memory database with collowing conditions:\nDesign and implement an in-memory SQL-like database, which should support the following set of operations / functionality: \nIt should be possible to create or delete tables in a database. \nA table definition comprises columns which have types. They can also have constraints \nThe supported column types are string and int. \nThe string type can have a maximum length of 20 characters &amp;  int type can have a minimum value of -1024 and a maximum value of 1024. \nIt should be possible to insert records in a table. \nIt should be able to Create Index on a single column \nIt should be possible to print all records in a table. \nIt should be possible to filter and display records whose column values match a given value. "
+                },
+                {
+                  "answerCount": 0,
+                  "question": "R2: Design a notification service \n\nR3: tech deep dive. Discussed one project for 1 hour. \n\nR4: Hiring manager round. Discussed projects. "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "EASY",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99250187,
+              "jobTitle": {
+                "text": "Operations Analyst"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "4 technical rounds, its just a vibe check. \n\nEspecially for non techies freshers. Just be confident and clarity of thoughts, explain the same in a structured way. Articulation is the key\n\nAll the best",
+              "reviewDateTime": "2025-08-08T22:58:28.12",
+              "source": null,
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Introduction, critical projects been worked upon, short term and long term goals"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 1,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "NEUTRAL",
+              "featured": false,
+              "id": 99305299,
+              "jobTitle": {
+                "text": "Senior Software Development Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Round1 : Machine Coding (90 min) -: Asked to design  in-memory relational data store.\nRound2: Design\nRound3: Hiring Manager \n\nGot rejected in round1 though i gave working solution but input i took was slightly different from ques statement .",
+              "reviewDateTime": "2025-08-12T09:22:13.89",
+              "source": "RECRUITER",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Ques: Implement an in-memory relational data store\nFeatures:\nCreate table\ncreateTable(, [Column list]) \n\nDelete Table\n\nInsert row \nability to generate unique id\nInsert row result should give newly created Id\ninsertRow(, [value list in the same order of table creation])\n\nUpdate row \nupdateRow(, [map of column name to updated value])\n\nDelete row \nDelete the rows where column matches the given values\ndeleteRow(, [map of column name to delete value])\nIndexing logic \n createIndex()\n \nAssumptions:\n- Field type all string, "
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99486474,
+              "jobTitle": {
+                "text": "Associate Software Engineer"
+              },
+              "negotiationDescription": null,
+              "outcome": "ACCEPT_OFFER",
+              "processDescription": "easy to medium interview\nasked everything in resume\nmedium level sql and oops concepts\nasked about final year project, \nasked about my branch whats the advantage of taking ur branch in ur college",
+              "reviewDateTime": "2025-08-20T18:20:16.12",
+              "source": "IN_PERSON",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "asked about whether i can handle upcoming tasks which are not from my zone"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 100014677,
+              "jobTitle": {
+                "text": "Software Development Engineer (SDE)"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "Question were technical but easy if you have good knowledge about IT fundamentals and basis of coding. They mostly focus on API and cloud service knowledge. My HR was very kind so overall i had a good interview experience .",
+              "reviewDateTime": "2025-09-15T16:01:42.383",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "Tell me about yourself and then started with technical question"
+                }
+              ]
+            },
+            {
+              "__typename": "InterviewIG",
+              "advice": null,
+              "countHelpful": 0,
+              "difficulty": "AVERAGE",
+              "employer": {
+                "name": "Razorpay Software Private Limited",
+                "squareLogoUrl": "https://media.glassdoor.com/sql/1146550/razorpay-squarelogo-1513366840606.png"
+              },
+              "employerResponses": [],
+              "experience": "POSITIVE",
+              "featured": false,
+              "id": 99717914,
+              "jobTitle": {
+                "text": "Product Support Engineer - Intern"
+              },
+              "negotiationDescription": null,
+              "outcome": "NO_OFFER",
+              "processDescription": "The interview process was an on campus placement. We had 2 interviews : Technical and HM. The Technical Interview was pretty straight forward, DSA, OOP, C++ and SQL grilling. The HM round was also nice but I was not a correct fit for their work hours and commitments.",
+              "reviewDateTime": "2025-09-01T15:24:04.65",
+              "source": "COLLEGE",
+              "userQuestions": [
+                {
+                  "answerCount": 0,
+                  "question": "What is Redis ? Explain it's advantages and use cases."
+                }
+              ]
+            }
+          ],
+          "totalNumberOfPages": 21
+        },
+        "locations": {
+          "__typename": "ReviewLocationsV2",
+          "locations": [
+            {
+              "atlasType": "N",
+              "id": 1,
+              "name": "United States"
+            },
+            {
+              "atlasType": "S",
+              "id": 428,
+              "name": "New York State"
+            },
+            {
+              "atlasType": "M",
+              "id": 615,
+              "name": "New York City, NY"
+            },
+            {
+              "atlasType": "C",
+              "id": 1132348,
+              "name": "New York, NY"
+            },
+            {
+              "atlasType": "S",
+              "id": 2733,
+              "name": "Iowa"
+            },
+            {
+              "atlasType": "M",
+              "id": 235,
+              "name": "Des Moines, IA"
+            },
+            {
+              "atlasType": "C",
+              "id": 1149254,
+              "name": "Indianola, IA"
+            },
+            {
+              "atlasType": "N",
+              "id": 115,
+              "name": "India"
+            },
+            {
+              "atlasType": "S",
+              "id": 4947,
+              "name": "Karnataka"
+            },
+            {
+              "atlasType": "M",
+              "id": 1091,
+              "name": "Bangalore, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2940587,
+              "name": "Bengaluru"
+            },
+            {
+              "atlasType": "C",
+              "id": 4471350,
+              "name": "Koramangala"
+            },
+            {
+              "atlasType": "C",
+              "id": 4469747,
+              "name": "Adugodi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1094,
+              "name": "Gulbarga, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2945878,
+              "name": "Indi, Karnataka"
+            },
+            {
+              "atlasType": "S",
+              "id": 4939,
+              "name": "Haryana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4937,
+              "name": "Delhi"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4953,
+              "name": "Tamil Nadu"
+            },
+            {
+              "atlasType": "M",
+              "id": 1067,
+              "name": "Chennai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2833209,
+              "name": "Chennai"
+            },
+            {
+              "atlasType": "S",
+              "id": 4938,
+              "name": "Gujarat"
+            },
+            {
+              "atlasType": "M",
+              "id": 1090,
+              "name": "Ahmadabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2935226,
+              "name": "Ahmedabad"
+            },
+            {
+              "atlasType": "S",
+              "id": 4952,
+              "name": "Rajasthan"
+            },
+            {
+              "atlasType": "M",
+              "id": 1093,
+              "name": "Jaipur, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2942216,
+              "name": "Jaipur, Rajasthan"
+            },
+            {
+              "atlasType": "S",
+              "id": 4944,
+              "name": "Maharashtra"
+            },
+            {
+              "atlasType": "M",
+              "id": 1070,
+              "name": "Mumbai, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2851180,
+              "name": "Mumbai"
+            },
+            {
+              "atlasType": "M",
+              "id": 1072,
+              "name": "Pune, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2856202,
+              "name": "Pune"
+            },
+            {
+              "atlasType": "S",
+              "id": 4955,
+              "name": "West Bengal"
+            },
+            {
+              "atlasType": "M",
+              "id": 1086,
+              "name": "Calcutta, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2901633,
+              "name": "Calcutta"
+            },
+            {
+              "atlasType": "S",
+              "id": 4963,
+              "name": "Uttar Pradesh"
+            },
+            {
+              "atlasType": "M",
+              "id": 1083,
+              "name": "New Delhi, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2921225,
+              "name": "Gurgaon, Haryana"
+            },
+            {
+              "atlasType": "C",
+              "id": 2891681,
+              "name": "New Delhi"
+            },
+            {
+              "atlasType": "C",
+              "id": 4477468,
+              "name": "Noida"
+            },
+            {
+              "atlasType": "C",
+              "id": 4468540,
+              "name": "Delhi Cantonment"
+            },
+            {
+              "atlasType": "S",
+              "id": 4942,
+              "name": "Kerala"
+            },
+            {
+              "atlasType": "M",
+              "id": 1082,
+              "name": "Cochin, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2887994,
+              "name": "Cochin"
+            },
+            {
+              "atlasType": "S",
+              "id": 12207,
+              "name": "Telangana"
+            },
+            {
+              "atlasType": "M",
+              "id": 1076,
+              "name": "Hyderabad, India"
+            },
+            {
+              "atlasType": "C",
+              "id": 2865319,
+              "name": "Hyderābād"
+            }
+          ]
+        }
+      },
+      "locations": [
+        {
+          "addressLine1": "Birla Centurion Century Mills Compound,  Pandurang Budhkar Marg, Worli,  Mumbai, Maharashtra ",
+          "cityName": "Mumbai",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 2.2
+            }
+          },
+          "id": 116363,
+          "postalCode": "400030"
+        },
+        {
+          "addressLine1": " Paras Twin Tower, Tower A, Sector 54, Golf Course Road, Gurugram, Haryana",
+          "cityName": "Gurgaon",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.7
+            }
+          },
+          "id": 116364,
+          "postalCode": "122002"
+        },
+        {
+          "addressLine1": "Ground Floor, SJR Cyber, 22, Laskar Hosur Road, Adugodi, Bangalore, Karnataka ",
+          "cityName": "Bengaluru",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.7
+            }
+          },
+          "id": 116362,
+          "postalCode": "560030"
+        },
+        {
+          "addressLine1": "Razorpay, 5th Floor,  SJR Primus, No. 1, 20th Main Road, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560034",
+          "cityName": "Bengaluru",
+          "country": {
+            "continent": {
+              "id": 3,
+              "name": "Asia"
+            }
+          },
+          "countryName": "India",
+          "employerReviews": {
+            "ratings": {
+              "overallRating": 3.7
+            }
+          },
+          "id": 167304,
+          "postalCode": "560034"
+        }
+      ]
+    },
+    "processed_data": {
+      "company_info": {
+        "id": 1146550,
+        "name": "Razorpay Software Private Limited",
+        "short_name": "Razorpay",
+        "logo_url": "https://media.glassdoor.com/sqls/1146550/razorpay-squarelogo-1513366840606.png",
+        "cover_photo": null,
+        "glassdoor_links": {
+          "__typename": "EiEmployerLinks",
+          "benefitsUrl": "/Benefits/Razorpay-Benefits-E1146550.htm",
+          "interviewUrl": "/Interview/Razorpay-Interview-Questions-E1146550.htm",
+          "jobsUrl": "/Jobs/Razorpay-Jobs-E1146550.htm",
+          "overviewUrl": "/Overview/Working-at-Razorpay-EI_IE1146550.11,19.htm",
+          "reviewsUrl": "/Reviews/Razorpay-Reviews-E1146550.htm",
+          "salariesUrl": "/Salary/Razorpay-Salaries-E1146550.htm"
+        }
+      },
+      "reviews_summary": {
+        "available": true,
+        "structure_type": "dict",
+        "keys": [
+          "demographicRatingsRG",
+          "employer",
+          "employerReviewsRG",
+          "reviewLocationsV2"
+        ]
+      },
+      "interview_summary": {
+        "available": true,
+        "structure_type": "dict",
+        "keys": [
+          "employerInterviews",
+          "locations"
+        ]
+      },
+      "salary_summary": {},
+      "locations_summary": {
+        "available": true,
+        "structure_type": "list",
+        "keys": []
+      }
+    },
+    "summary": {
+      "company_name": "Razorpay Software Private Limited",
+      "location_filter": "India",
+      "company_id": 1146550,
+      "official_name": "Razorpay Software Private Limited",
+      "short_name": "Razorpay",
+      "logo_url": "https://media.glassdoor.com/sqls/1146550/razorpay-squarelogo-1513366840606.png",
+      "cover_photo_url": null,
+      "glassdoor_available": true,
+      "data_availability": {
+        "base_info": true,
+        "reviews": true,
+        "interviews": true,
+        "locations": true
+      },
+      "glassdoor_links": {
+        "__typename": "EiEmployerLinks",
+        "benefitsUrl": "/Benefits/Razorpay-Benefits-E1146550.htm",
+        "interviewUrl": "/Interview/Razorpay-Interview-Questions-E1146550.htm",
+        "jobsUrl": "/Jobs/Razorpay-Jobs-E1146550.htm",
+        "overviewUrl": "/Overview/Working-at-Razorpay-EI_IE1146550.11,19.htm",
+        "reviewsUrl": "/Reviews/Razorpay-Reviews-E1146550.htm",
+        "salariesUrl": "/Salary/Razorpay-Salaries-E1146550.htm"
+      },
+      "recommendation": "Company verified on Glassdoor. Official name: Razorpay Software Private Limited. Location data available for India region. Additional research data available through Glassdoor links."
+    }
+  },
+  "salary_data": {
+    "status": "OK",
+    "request_id": "2a4a23ea-ccdb-468b-9f41-e8d717277b1b",
+    "parameters": {
+      "job_title": "full stack engineer",
+      "location": "bangalore",
+      "location_type": "ANY",
+      "domain": "www.glassdoor.com",
+      "years_of_experience": null
+    },
+    "data": {
+      "location": "Bangalore, India",
+      "job_title": "Full Stack Engineer",
+      "min_salary": 650000,
+      "max_salary": 1734187.5,
+      "median_salary": 1000000,
+      "min_base_salary": 600000,
+      "max_base_salary": 1542000,
+      "median_base_salary": 900000,
+      "min_additional_pay": 50000,
+      "max_additional_pay": 192187.5,
+      "median_additional_pay": 100000,
+      "salary_period": "YEAR",
+      "salary_currency": "INR",
+      "salary_count": 164,
+      "salaries_updated_at": "2023-09-25T13:04:18.000Z",
+      "link": "https://www.glassdoor.com/Salaries/company-salaries.htm?suggestCount=0&suggestChosen=false&sc.keyword=Full%20Stack%20Engineer&locT=C&locId=2940587",
+      "confidence": "VERY_HIGH"
+    }
+  }
+}
